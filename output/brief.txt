@@ -1,81 +1,74 @@
-Morning Brief — November 29, 2026
+Morning Brief — November 30, 2026
 
-Seattle Sports Today
-- San Francisco 49ers vs Seattle Seahawks — 11/29 - 4:25 PM EST
-
-Chestnut Hill Weather
-- 41° to 55° today. Right now it's 55° and feels like 48°.
-- Around 8 AM: 43° | 2 PM: 55° | 8 PM: 45°.
-- Wear: light jacket.
 
 Breaking News
-- [Markets] A stock-market bottom could be forming — but the Fed remains a wild card - MarketWatch
-  Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnBOLWFqYURfdG14ZU9kbjdnUUtCMUdQYTNucWt3eDV0WWV4YVZVNDFQb2lpdnJvTDJyTG90VExDNmtGamdPVEtBa0RuN3dFXzVmMVVRdDhJTWtwRlBRWVVwTEp3OWNVNlJrQWRHNlNnM1lSbUN0bkFkeVE3STUyY1BpNWRtaXBVYXZNQjhDMF9GbGlEXy1EaEVWS0lZMFVoanVzalJqRnlOd2cyV0lvaldNRQ?oc=5
+- [Markets] Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month, Anthropic stock surges as AI trade reignites - Yahoo Finance
+  Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmE3bG1Fd1pZV0YzYU5DYTB5SHA4alVWXzJaWEVNZXp4SFhNZVBsSlQ5N3BUM3lPd2tHeHpzcHNYeU8zSVJ5SjlsZDlvdUFXQ056eWU0MkpycDlFaEt5NlhUSlRXbTFQN1dueGQ3SGEtdEt5N0ctSVRIbkM2QzRxQktmU0g4cjRHQ2g1aXMyMjUyYTlvT3UxU0FCOVNUeEZxWnU3STVLTHloLXhlYTI2UWpkaTd3WlJnUVNoS1d3?oc=5
 
-- [Markets] The Fed Has Exposed A $3 Trillion Risk In AI Stocks - Forbes
-  Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxPeV9JNi1ES2JTTHlFaUI1Rl9FRE5mcTNfU0k5RWtDZHNIWGZ6ejVkR05DRTdLRWRYTjVBdDNJdkdsNktKR2pqbHhLTHlENFJUdVVUQkdWMFdRNHpIaUtWY3NWbjRmQ0pSV1JqNjc2VTlmbXoxckpXbkZfMFl5RUJXTEJENkQ1bzJabHNDcDJNUHR5Z2dLYlFqMmJfTTdERzVKR3c?oc=5
+- [Markets] U.S. Stocks Rise as Tech Stocks Keep Moving Higher - WSJ
+  Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVl6RnJ2VVVpRTJfdFlXQ3UwVDNlNnJUTVF4bFJXUFFkR0lLQjNobGVJc2RocWI4Rmh3eDlBOW5Nb3JmSmJPRVZfY0NQZ3J2VE5BeF9MdmNfVVd3Vmt5azRRV2F2UmpXc1MtNVRJZzhXQjI3Y2ZwTTJSUjVYX3hoRXJhRHFYUzNxQ3V0TlZSUGZmR2tLRnZZR3BoZkxjaU5YNnZhYm12WDRUQQ?oc=5
 
-- [Markets] Steady US Job Growth Set to Keep the Fed’s Focus on Inflation - Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxQSFA0ei1lNEFLYmNHQ09uSXBRaDBDQmV1NGFlTGVXTGtjNmJCUjBzVXFHS3hRTEpsbVFlekFSSi1KcEFyVVJEd0NrVXZiUlNBMzdTTC1JQjBRZWNzNHk1TFNrb2tFSXdGd0tHYU9JcUticHI0Rk1TbnZKZ3dVb041SlpMWFZZWVh4M0pnVGdsSWZwLXM?oc=5
+- [Markets] Cybersecurity Leader Okta Triggers Buy Signal, But Quarterly Earnings Imminent - Investor's Business Daily
+  Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGN2OEtkZndIekJYUlNNcHJlc0ZlQVNJMFZDcGtFX29mZmZQVHd3Y3ZITFpKUGc3YkZIb1RUNWl0TFJ2NWFScV85cDJOVkhXbFA3aVEzaG9tU0RnVnF2U0FTSUV4VkUwOGpjWDBxZ0hZc1FBTHUzTHQzSkhNR1RveUd2cjAwekllMTV2a0g2QTVZTWo0aXVPVXNaOA?oc=5
 
 
 Must Read Today
 - [Travel / Boop Relevance] Booking Holdings' travel startup Vayo starts booking trips with AI agents, even on rival Expedia - GeekWire
   Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNejNTdG1EWGVTMVNFMkI3SjJIX3NXOF8tbVd4eWk5ZXF2dnd2MWJZRVBMWGdZdW9TUEk3T1lsT1pFZDB0Sks5ZTJ1SFZULVhBQlNCTTdLOVBEVjM4d2J5WHd6WnhQVTJMXzNHVTQwWFhfQUxZcjgxMGZxMXVEUEczcGZnazQ4SG9McjIyblRrQXl3eExxcWFkelktV1VKQjdjR25MNzZiQVBCVWVxbVNQVUFQRTYtbWtUUnoyRWxuVzhrMm8?oc=5
 
-- [AI] Meta Muse’s Black Friday Test Shows AI Agents Need Retailer Approval - Forbes
-  Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlI1b1R1bVZIOFBYZzNVZHNhWGQyUG9LcU9kdWhjOHVYMU1MLUhDUE1Pb1hYZFZwdnNUUU1PZ0FtS3o1M0tWZ2tfRjI5V2pkNmwyc3JNaXRLd19wNi0xTVdkel9YYWZmbWFwNmxfWmtDSDlnUlJUMHUtdUlTOXFYV1Z0NGFzRXV1aG9LOW1TV0JMdnBwdmpYd0pndWlfU1RmaXdDLUQtT3VBTU9Bcnl2RW1zQnVPYnhHa3VtVQ?oc=5
+- [AI] Anthropic stock soars Monday as CEO pushes for federal regulations on artificial intelligence industry - Fox Business
+  Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWZ0Yk9pYVkwcEtkdmluR3E4NTZqWlE1Y0RoQ21fUWdxSnhaeHNMbFViNlozY1hJVjBsbDR3NFdXSGhRYXJOQUlHbmVxM0RyQ3dZd19UT2JTb2xTSDZ5ckFHNzRUZWJqZm9Bb1R2WnVYTVU1UFlQVk5KWjhGVDdSWEItblZ5LU03NmFka0RoUHBMYXPSAZgBQVVfeXFMT3NxQTZXeHpwNUVnbUdGdFN6am9zTGE5U0dXb1pIUmRvZ1gxclFEbGkybVZsS1F5djZTbXFUTEl0bEhVOEdKUld4cWFNLTNYSEE5dFlvdkJOU2R0X3BpbXRxRjl3aEFqYVltQmpib0hXUTExSG13RGc2WFlZb29KaEluR3F1eVJFWFlTM0FfQUotVDVORU1tcU0?oc=5
 
-- [AI] Using Muse, ChatGPT's dots or Grok Bot on Cyber Monday? How to let an AI agent shop without getting burned - Yahoo
-  Link: https://news.google.com/rss/articles/CBMi7AFBVV95cUxPemxtNVoyR1puclM0c3hwRzFFV1FkazRYbmc5TmtnT1Q3RlRaYjJRa0ZnWndHUi1SWjhfQTF4enJLM2dDRnpNWUVDaUhoOVZCTk1Nb3VFakZCbFQtdHVFeUpjeGMtUlVFVmVndEFDazNkck8wVmpGSm1TWFJCd0owN1pOTkM1QUoxcjJYbXQtTGxFajVLOTFKVlB4VUtvT1pLVW5rOV9WbVh3WnR3NmJDLUlRejhaWHN2bk9zbTZuTzl0MmNCM1kxRl9NaVpTRU9IdmdfTTFpTTUxZUl5UXNOVE5iN3p4czY3aGcxdw?oc=5
+- [Markets] As S&P 500 Caps Awful November, This Signal Bodes Well For Growth Stocks - Investor's Business Daily
+  Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxPUURpVGVQMGUzSS1obll4WTRhQ25aUk8zVTVZQTBIZDZDVFdvVDBkQVc2S0c3VnVKYWItam5sbEVWQTJlZ25EY29KQkhSTDZtdW0wckRQb1M1a2EzOGdJakExZ0J0WkxNUU01VWdwZGtOT1VyQkdSUGJRSTh4RE9SelhObFhDX1VMcHZ6dUItTUs?oc=5
 
-- [Travel / Boop Relevance] Korean Startup Wins Trip.com Golf Booking Deal - Seoul Economic Daily
-  Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNcjdfblJfZGZZM1JNa3RaWWdOdEo3aWp4bHhOTGZHaUxtRmZXUHNlTjRHNDdIV00xbXhPcHRSRTJIV1FQa01STm1xa3NDc19zZjl0dnYySjlnSS1qdjFWMWFCd0ZzWVk1bWlZcWZORllOdWVXcW5zclJfOENoUV9XcTU5QnUtZ3ZrVEZpUVZrbEg?oc=5
+- [AI] Amazon takes another shot at productivity software, this time with AI agents - Ars Technica
+  Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxOak9GaU1TRWJOcW9PSDJpX21ENm1LZXpPYU1rUnV6NWFUVzlCUm56WUNaT1piNWp4aXJzMS1XS3g0Y3VFSWhVbWJUbG1VV3hhRmF4dnF5RktMZ01hS09XNVRGbllDR3pId0N3NlRuMUZraDh2WW93REVKMkdxUzlXTV8wMnFuOWxScnBLaU04aExJOWFIQ1QyRkY1R0ZRSkZNczBvN2xmYUg4S285TEJPYTJDUElqWktKdERHTFVDR1VZOTZMNzh6RmVZMA?oc=5
 
-- [Markets] Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe - Investor's Business Daily
-  Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxQejRnMmdnUXd2VDF5Vk9xQ1lTb3NMMWJWanhnaTNSb252VFFEckFiQkhJVGVDVmNvNlpEU29BS2lRNFk3Qkxjc1RfVnpRLWpzQWlWbGFvcFE1SDdYZExfSlZEOU1mZHRKbmV5Szk3dmpaa0gtTWd1MXl6NldhM3VVRlJKeXNnZWoyWjJaaHhPUkNBcV8wdzA3V3hBTTlJWmhQUXY4MWtn?oc=5
+- [AI] Meta's AI agent Muse hit 11 dead ends during a $200 holiday shopping test — and Amazon blocked it entirely - Yahoo Finance
+  Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXYwSGxpVmJZU3R3MldHeWVYX3hCX3EzalpjR1ZpZDZGU3dwT0MzeWpUa041Zlp5SG1EYk1zbE50cDdER3hTZDdfQXVpbHY1OVRpRl9HVS1nNjdvNFFCSldCQW12Xy1lUnBmQjloVzdHcjNPYUV0SlhySkM3bzA2SV9BSU55TVNCSnhtalVFaWs?oc=5
 
 
 AI
-- Q3 2026 Life Science Benchmarks and AI Infrastructure Shifts: Technical Telemetry, Lab Automation, and Security Hardening for Bioprocessing Pipelines + Video - Howl.Link
-  Summary: Howl.Link
-  Link: https://news.google.com/rss/articles/CBMiO0FVX3lxTE9VRjRQUmhqc2ZJVDNrd2p1eG5BRUpONzd4ZW9OQnp2SzVRQWJVdmowREVOeUhlUjJTRUZZ?oc=5
+- AI Chatbots Need the Guardrails Social Media Never Got - Tech Policy Press
+  Summary: Tech Policy Press
+  Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxOdzA2Vm1Mc0JUbHFlaU5QZTJjZENVcjRGb3lLcEtnWDNURWgzRS1uSzExTXc3MWNBVV9rWXVqelRQdW5rRFpXSVFocXFicTY3cGJYYVFobFBXd0hJdnF5UlB1YjR0aXp4Z0VoQ0ktVGhTYmJqOWt3TlhMSkp4WlZhal9vM1VkVXNHdWFTcQ?oc=5
 
-- AI agents that shop for you are changing how retail advertising works - Marketplace.org
-  Summary: Marketplace.org
-  Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxOX0NUMGVaTXRrNUprU3dpcC1FWnBWMU1SenFCbzFROEU3ZENITUcxRFFmc05iQTZIN1B5M2xxUUhkcVl0UVRRaGFEb2FwU19iRWxyc3EzRTZEcnpkY1JPbnAyUkVxOTQwczdVajhhYkRCaENmczBwUDdlMzFTeDhWN25wRVRyTGI3RUJYaGk3QThKOS1CS25oOWRTV1NQYVZwSkcwVTItU0k5NE1lZ3c?oc=5
+- Qualcomm (QCOM) Gains A New AI Chip Link With $200 Million Funding - Yahoo Finance
+  Summary: Yahoo Finance
+  Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxNSTVhcEM2N19zbFJSMkk5MHFHcGpuMEJnSW90QXAwaDVGbTN5Z0E5NzlpNnVicEFRYUNDaGFMVlVHRUhPQ1VlWWJ5cHlNYjVveWFGZDk5ZERCaTljMFhLRFEtaHI5bENsSHotQVdDRDNkN1ZoamNtRFR0UTJjVURxSHRmbTdkTTA2UVdJVnQ1ZkNzRVpSV1E?oc=5
 
-- Black Friday will put AI shopping agents to the test. Consumers aren’t buying it yet - Fortune
-  Summary: Fortune
-  Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxPVEU4blA5ZW44bFZfcHR4NjVVODA4bjdIaEw3eXg5WW5Vc0hLT1VQaUtQWThPbjV0OG9HQUp2MUEwemJHQTZSWk9rSlJndHJib2t0UG91WHUxZmhzSUVCeEh5TFE2M2VqY3lMdk1nc0draW5xS3Rrc1pQOXlrVjhtRWV4amQwQQ?oc=5
+- Funding a software startup when AI gets all the venture money - DevPro Journal
+  Summary: DevPro Journal
+  Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxNS3dYNm9SQmNrcnRYZXNpZGFTcVN6cHNwbEYtRWtiOWR4RFAxN1BKRFlGT2JjX19KTnlQOGpmNHVZMDl0X2NsQVBqdEJsYmFzWkZKeDAwQkZKR1o0eHEwa3QybkVHdnVQVTJYUjY4TnlHU2dGWjhmeVVHVUNaeTBsX1MxMmxYUjQ?oc=5
 
 
 Markets
-- A Bear Market in AI Stocks Could Be Good News for International ETFs -- For This 1 Big Reason - Yahoo Finance
-  Summary: Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxOVXpqVUY3WXU5M1hHa1VOaEdxQUVQdHdUNmdlSXFkYTFfNDNickNKbHN4aTlVY0t4UERfSFFGdGRLb21EV2xpZjJCeEZkRXY4ZWZHemJCb25rWEJXamptbkkyOG9YaHBPbUtpNE05OEdSNkFsWEVGQXZ1NnYyRkFDQkV2ZnVTLWFJekZsRTN5eC16UW9QU0tXN3U1S28?oc=5
+- Stock Market Today: Nasdaq Moves Higher as Chip and AI Stock Claw Back — Live Updates - WSJ
+  Summary: WSJ
+  Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxPcjFfY0xkWWh2X1kyRDFNVGh6QmRrWVUwb1d0a0JYcFR1c1gzV0JUVDB4NTJsYU5LbzNMamx1aWZXeG9QQVJQYmRvZGtVRkdjdEdQaUlkTmhvdFEtUURab1l6ZldMWmZFaHZBaGNIYlhiZUU2aEFvYVktZUNCZ2xMeVFJcWh6bFE?oc=5
 
-- A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks - Yahoo Finance
-  Summary: Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNdmZGV19oa0xyVjRNX0JhYXF2ZHU3c0xEdHBZblhKeVBNejNRVGpqcGFxdGtTNm1VTkVCOWlTNWFHeTIwdlo5Wkp0aXR2OE1PNTR6clNmQTgyUFA3dmsydkttSkE2QXR5LXRvUXdyTmsxMFd5YlpmdDVCMWZBRDdRQUNVNmtuQ05URkVDbVNzdDVadjV3RWNfTFhHNjV0cS1D?oc=5
+- What a wobbling stock market means for Fed rate hikes - Axios
+  Summary: Axios
+  Link: https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5
 
-- Stock Market News, Nov. 10, 2026: Dow ends lower, S&P 500 and Nasdaq snap 2-day win streaks as Treasury yields climb after hot inflation data; CoreWeave results on tap - MarketWatch
-  Summary: MarketWatch
-  Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMkg4bUNJQk5GdWlTOHVmUWVob1NxTmRsNnBtWVBMS0pMZWM4eHZ4X1ljcjM0TENBbUNDTG10Q0I3eU5Ca1FJUWloNGVZelpneDhlQmtDZm5qYVZlQm5Jd1hQc2NIMUhudmRUQWxad1VQcm4tMzhOYkRWSnIxS3djWmJreTNGWnZqY2JOWVkyU3I3a1g5cHB0NHJmVkw3Yks5M1JVeEFXQ2pOelE1dW9mR3NJX0I4UUw2VmIyMUVoaUwwbjg?oc=5
+- Stock Market Today, November 30, 2026: Tech Stocks Keep Regaining Ground - Eurasia Business News
+  Summary: Eurasia Business News
+  Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxPYktHMEwyUEdyUURaWUV1YU9sdUlxQlBFQzhCTVlVeElkd2NENFc2UVFHSUpueldJT3BfT2UxdVBKUEVCU2d3VjFQS1N3YUxjMVQ1Yks2Skk4YzNNXzlnNTYyd0tVcFpON3pKZWlFN2x3QnpfQ3ZOOENtNkQ0OVdOamx1TjZMSFRMalFQdUlXTWdZSnJ4TGFSVm44OElheU1meGUtNEVCV0N2T05DeF9ta1JHRQ?oc=5
 
 
 Travel / Boop Relevance
-- easyJet brings AI-powered travel planning and booking to customers through Meta’s Muse - Future Travel Experience
-  Summary: Future Travel Experience
-  Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxObzl0cGhJQnVFVVZWLXpXWDk4STRDZnBHelZsQ1NfMDJpVEhIREtFekVSWGtvbjBuY3lZTWpRQVcxR1lvQ29UVmZ4bWJBczRRX3NsdFFmdFowS1p3NDJ3aDVBWjlLYVlQUEVVUUpEODEyVHhpZEdTNXBucEdPaERrelBaZXM1ZnRSOU9TZnZZX2ZFN2MxYll1V0VCSjhWODVRQl9HT1NrUVkyMFFaMnpkOVZxMUFBeW1VR1pHaGV6RmhwNmVxSlNiM0dwaHRHQQ?oc=5
+- Muslim-friendly booking could be the biggest open race in Asian travel tech | Report - Web In Travel
+  Summary: Web In Travel
+  Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNSFlKUHNUZXUycWFYREpfSFNXRkUybUdSU3p6TFVaeEFEVGs1WnMtUVlyWVYyQ2tpaGdHMkotYy1zQlo2RF9yQ016c29ZNmJ4NjFFOExnVUhQTzRIdElzcmN5bmFwOWNsME1oaHRQY09PWDhqNDVCd2g3cnRzcE4talI3Sld3ejNhVjREbmlIOWlnSlVETW9GNEprTkxDMDVTNkNXcGRVTWg5a2I2MWw3cQ?oc=5
 
-- Travelers turn to AI chatbots to plan trips, but experts say verify bookings yourself - KSNV
-  Summary: KSNV
-  Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTdTaWhYcFhlc0N5R25vZWRDSVduWk5PNHd2UG9qWGJ3NE9XNFNsTjl1N3IyUHZ1T2MzZTBFdUt5Wk9jQ0VYeEdvUzNtOER6c19WMDVNS19McFRyci1NdklxZFdhd2RPSTlVM3lGLVVNV3lpaDBlVzJNU1FibHhTM1ZUVlYwMFZidU9wMVZxdXNhYjZDLXEzZWowWGxmYl9LbDE3N3kxRXdHaU5xMDQ3M2VqdktVZw?oc=5
+- Major Travel launches cruise booking function after trade trial - Travel Weekly - Home
+  Summary: Major Travel launches cruise booking function after trade trial Travel Weekly - Home
+  Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1NER3QtWkRUdG9LT0VqSTFPbG9JUV8yOTVnMmMtZzQ0UWJkS1NwaWxwV3JHb05PTEh4VzR0d19abEJDRFN4RTBRNkNNb0NaQVdncFlSbG5abDlnMFRXTlVpR0lxanRydGZvb1dvbG00ZmdVeUpDQVVpZU9XQUEwWTVBRk5LSDYtU2plQmJkSnI3SGNEa3NFQVJibw?oc=5
 
-- American Airlines Rolls Out New Digital Tools For Seamless Booking and Travel - Travel Pulse
-  Summary: Travel Pulse
-  Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2swblg3UVdhbjVpSDRiNXRlQkY2Y05BMHROUEpQdGwyQnVwcm5xamNBSGo2T3p0WDRvTUoxb1liNjZjZVl1aDNTM1BlNFNjRkh6a3R0YzJUZHZWMlBwblZMZ1M1MHlyRDFoZWt5WTJpbHRjWmp4U1EwSWxJcV9zVUUwaHVtclNlUk5RQVh6aTRHYmtna3NkQ1NlSzBQVnY2M3N1WlpxaEl1VXhYb3prbmpiU1ppRWh2WTBxVGg3MlRzNlo4RE5r?oc=5
+- ZentrumHub Acquires Techspian to Strengthen Its AI and Automation Capabilities in Travel Technology - Indian Startup Times
+  Summary: Indian Startup Times
+  Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0pxcWtBTkgtTzFWYldLZnpscDlZTC1raWpKU0pzb3pnZzFBSnM3d1RKU19CQUxMcU5IaHh0bnFlVXFlZDJqTmRCOGg5QWdDNmloZ25ZeGRraU12Nlo2R2owcEQ4Vk5wVm5qNGViVW5qVml3cXNOS2FuQVUwenU2TEh0ZVVNQTlsTkR3OUhnUGRtQlF2aXJqLVRmaGdqOHRrWEgybVR0d29KT2RTVGtWd0N6YlMxQ3BaSTAzS3RLTWM1c2p6SW56WXdkYjdRcU81bkZlQm8ydw?oc=5
 
 
 Bottom Line
