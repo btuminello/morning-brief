@@ -1,70 +1,66 @@
-Morning Brief — December 04, 2026
+Morning Brief — December 05, 2026
 
-Chestnut Hill Weather
-- 42° to 54° today. Right now it's 53° and feels like 46°.
-- Around 8 AM: 45° | 2 PM: 53° | 8 PM: 43°.
-- Wear: light jacket.
 
 Breaking News
-- [Markets] AI stocks react to OpenAI missing Q4 revenue target - Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxPNFBvaEdPU3J3aEV0VWJWSVQ4MXQ4WEF1SVR5bHFpRXZpSFc0dmIzUG5XTllzcnlSVTFtRzlQdTNMbFBFSUlubXcwcjl0VkZzbGlJU09SOWZmcGR5dGVETktRNDZ0OXViako2YTNFV2JjckhVRzdKVFFTdEVfeUVLT2RUNA?oc=5
+- [AI] New York DFS Launches Inquiry into Consumer-Facing Agentic AI in Financial Services - FF News
+  Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxQT05MdVB5OFVkWjJnWG1zTGlsNnhBSFFwcTRqY0hvUzBtMUQ3TEVDcXBpdWhuT2x4SnFXaVEyVGt5a3BWRVU0eDF2ZGNLT2hXQkt5SkRzdTNNZkxPRzhJTGp4ZUFwM0VHd19YRTg2SWtxNHNja2NscUZXRVc2UFhTUGtxM0IxTTZpanJHV1ZOQ1J6bGJMR0I1azNQdl9aaUZ0WkxYeDZXZGpGdlVUS252ZVYwRQ?oc=5
 
-- [Markets] Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises - Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPMnE4UkVNYnJUb2NiT1c1VnI3NGduVk9QeHk1U2RlempuYzhlMFNCOWJqOEhKeGFObmNHSEdLTHdqN1gzZENmZzB2QXVFRzBaVC1YVWR0Z1EtOHMyR0JsaURvWTlCYWRVRVpkNXU1dkZaTTRfbzVObzlzcFhKZF9qRWpETHpYWHVRRFRMajdGNUlpd0ZIR2hNSkRwNWZaQl9VRW1lLVE3eXE4S0wzakQtYlU5Tm1UaWtjVnpBRQ?oc=5
+- [Markets] Could the Fed be getting the inflation picture all wrong? - Marketplace.org
+  Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxQM0tadzRjZlgwejFPN29LbmFxbHJxNE1JeFZpUHZoLU1ZV2JrQXBfaFRneFdsazBINkdNblJoV01JTWpyamlEQW84dXVQTno4YjZ1NGFTUGVDLXlHdm9SS2tMbnM2cktvSm41c0FFbUJqYzR1UUY0ek1NTFBaMHBtM2dSb1QycjNJdURyUkhicjZZTG9CQ3Y0T19JcFZRUWs?oc=5
 
-- [Markets] Despite Lackluster Job Gains, Fed Remains Focused on Inflation - The New York Times
-  Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxNZU53MWZBX0tJQ3g5bFcwYmRhNVJMdzJ1bEVLSDVOTnFRWERKUGNUZWJuRThyZFRULXRXczQ3MFloUVpfY05TckdOMzBoeWJQVTZzeDRxUmRVRkhKMFMwYjZ2ZkFHdkpHUXR4T0tDQXhBb0lUQ3J6VmFQc05VdHpRd1ZHMUNPVlRfT2c?oc=5
+- [Travel / Boop Relevance] Trip planning startup Gaidly raises pre-seed funding through Google-partnered AI program - PhocusWire
+  Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxONTJmOUhtaDZXMWZ5a29mN0JIZWYybzQ2SUZ6dWVYYUVCY1cySVo1UHl6ZVlWX0xVNWtDenpUcVJmOHNWQzFXY3k4c01KMzg1UDY5a01RYXBBMWVkZWctanNWdE1NNzVKSXZHZnd1OFBkNGRlaWlpOWZBLWNoS2V3Mkk4czJWeU4tWlZKYWZqR2JWd1N3UHRPTTJ0ZHJBemVTNFlHblhYVWhTb0NXLXB2aTNudDctMHJKT1hLZHE2VjNCR0NOV3JJ?oc=5
 
 
 Must Read Today
-- [Markets] S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates - CNBC
-  Link: https://news.google.com/rss/articles/CBMid0FVX3lxTFBFbDlLX1dkMmdLMVhtUkpPNHlRQUdhNi1COF9CZU1EMXo5X2RJQ2Y2Z0Vtbm1GM0FBNFo2VmtGcm1lSXFvT3ZLT1V3TjVvdmtidUdoREktMWhRUnBqNVN0NVJFQUljUmZiNGdrUC1jWVN2bkpQcWY00gF8QVVfeXFMT3RMbzFIMEJJUFR1eko2eDNIeGpXanpsSTNHbll1YVBGUnpMTkU5aUxkY1pBdV9GY2xDclVPTUwzaXJWZlFzRXUzR3RWQzdTTXJEWS1JdEhaX29iSFhmelhla2Q1alotcDlBYldROGlqWGdrdXFvaTJ0RU1TQw?oc=5
-
-- [AI] United Airlines bans AI agents from booking flights for customers - Mashable
-  Link: https://news.google.com/rss/articles/CBMifEFVX3lxTFBmdmM0QjZKMGdXbWN2cW1KWEFJQ3huVl9nNXIyVnVzZTZHdVNOU3FxSVdVQmxsRmlsRjNmSC1mbkdxWVFteWhUT29SeHJhUTFtUERYRi1iN19EQ2JwRFV2akRkY1h5RUhDbzZodUNWTjlqQ041VUY0SzVVdnA?oc=5
+- [AI] Consumer Tech (Nov 30-Dec 4): Nvidia CEO Admits Affair, Trump Wants AI Data Centers & Bitcoin To Pay More - Benzinga
+  Link: https://news.google.com/rss/articles/CBMigwJBVV95cUxNNEdNMGlhOXBnRGhvbnVrQ3V2eUFGUjkyWFhvZnZFUTg1TllGNHpFbDNLWVdmRnppc0ZKanZyY0k2US10aHJkMFpWb3dqTzRvbTlvblA2QjJjeVo2YnJNeDN5cVk3OUdXVW51VlhzOGlJb2c2Rzd2ZDlxelU0RHlNWUVPa0FxczRPajYzblpaMlYyNUtya0Q2ajIxLVlkUXdTRVNVRFpkUmhLUUhibzg0TDgweG5ZenRreHJpQ1JtVU1mWGgyR2pqbEw3TXl0MHpiY1kxV1RCRDFJb09fRklzUTM3bjdBd2tjMzQyUks1VVRhUE9EQVU3ZUgtS3U4bzhFTWF3?oc=5
 
 - [Travel / Boop Relevance] Booking Holdings' travel startup Vayo starts booking trips with AI agents, even on rival Expedia - GeekWire
   Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNejNTdG1EWGVTMVNFMkI3SjJIX3NXOF8tbVd4eWk5ZXF2dnd2MWJZRVBMWGdZdW9TUEk3T1lsT1pFZDB0Sks5ZTJ1SFZULVhBQlNCTTdLOVBEVjM4d2J5WHd6WnhQVTJMXzNHVTQwWFhfQUxZcjgxMGZxMXVEUEczcGZnazQ4SG9McjIyblRrQXl3eExxcWFkelktV1VKQjdjR25MNzZiQVBCVWVxbVNQVUFQRTYtbWtUUnoyRWxuVzhrMm8?oc=5
 
-- [AI] OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall - Investor's Business Daily
-  Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5
+- [AI] Pebble’s $75 ring puts AI agents at your fingertips - TechCrunch
+  Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxObkFqWDYxRFFwT0phX1B0X0xvMnY2R1JVQ0hUWGo1TkFkT2V1MEFqV3lJUk9mYk1KbjZxMnlXTWo2Rkt3YWh0ME1HX3NzSnZrMkpPNTQxSFhaT05TazJYaGVBRlJSWlFac3FSVl9XTTMwUF9fd3ZGT0dQdUJobk9kVlVNaFRTZDZZOHl2bQ?oc=5
 
-- [Travel / Boop Relevance] Sarah Gilmore has been named Director, Government Affairs & Policy Intelligence at Travel Technology Association (Travel Tech) - Hospitality Net
-  Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE1Yd3U5dXl1MEZXTjZWWVFhOUpiRXVXNUY3ZmVUS0d6MnZCS1cxXzBqUTVQY0ZNV1dWQVRQSWtaNzFhT05tN3J0U2VIM0JSWm4xMExqNjEzU0VYVENlNDI0akdVckFuMUdrOG1YZEFPMm9WaFk?oc=5
+- [AI] ‘Unified across the political spectrum’: protesters march in London to demand AI regulation - The Guardian
+  Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5
+
+- [Markets] 3 Stocks Riding The AI Data Center Buildout In The US - Yahoo Finance
+  Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxONUxlYWZTNlFHZEd0cWpGUjJMME1oWkZkRDh3ZjgwV1hDQ1dKNTFnQThSTzlic3plUllnTnA4b0lLNnM4OFBpYnE4alhObHVQaG5RQ0tRd2dzZ1A2WWxXenM5ZXNsZElQeGtId1JSN0pHd3pqQmwzSUJtWlB1TlMxN1k5VTdWcC1TU2Fkb2ZkR1k?oc=5
 
 
 AI
-- Who's Responsible for the AI Agents Running in Your Network? - Dark Reading
-  Summary: Dark Reading
-  Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGtMeEVtU0I4S2pJUmlDTHU5ZmlIa1VoWEJCQ0J4dW03c09pRWNJVWFONlVDYnozcDdiWlZsb2djUlIxbXh5U052UDVza0R6X2pmNGo1TFZ5NlBVaDdCS1ZNd0YtQ2VIcmNJeFl4a0FNcmdHRkFUalY5bkczRWF6bHJOM3VFTTJ4NXNUNmNDQmdpOVpNRFRnVVA2MWZMZzJybnFv?oc=5
+- New York Regulator Asks for Input on Consumer AI Agents - ACA International
+  Summary: ACA International
+  Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxQVUVYZy04TjE4QkxQRVNCeDFkUWVHU2RBZDhIU3hOZ05GeHVIbkZMdlB3NXNlT0JsY0tPTXNHaG9LMERXYi1tbnlseGJueEVBLWIzTnI2a21LWC1GX3dlbDR3ZXlZWnlvTlZYaW1YRVJHQVYzcWpza0Z4dVBndk16SGR3NV9rblUzampyR1g5MEp6RjZPS3M3ckFR?oc=5
 
-- How Perplexity Fought Off An AI Agent Attack With A Defensive Swarm - Forbes
-  Summary: Forbes
-  Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb1h3X3kyRFBLTHFyYjBoWXdCUzJ4UDE4ZVdzejJUWDlibzAzNDNESmpxdk1yTzZmbnhDMFFUaTM2WldwSDBGcEM2dTJmc21tcm8tRDZIaklyeUF2dUhBdTE3R3pRQ3djNHpORE1QX2hCUHVoSW9RVGR2YW9WMzBRU3AyZlIzeDNSdGJyNGJLS0twamcwT2x5c2FORFZlb2s5VTV0WFhJUmhKSG1tUnBVN1JWbjVINS13?oc=5
+- An AI Agent Just Hacked the People Who Hunt Hackers: Your Perimeter Was Already Gone - HackerNoon
+  Summary: HackerNoon
+  Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTFNpa3JRNnJaVVVabGlvYW52enlkRXQ0MEZySmV1NU5NTmJqd3hGTW5LVmRoS0tMV2lhSkQ2QUx4SnhhY2ZoS3V4WUh5VUNheUpoSG1wTkQ1RWVYc0oyRGNHbTd0TThVUTNXVkgxNjd0RnNmcVZLTERlYkZaaVI4eC1UTUxvQnM1YkFPbjFOQm4tZV9EM1Zhc3hIRV9tSjRJaXlON0huX1Z4QQ?oc=5
 
-- Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes - Bloomberg.com
-  Summary: Bloomberg.com
-  Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5
+- 5 Most Popular AI Infrastructure Stocks Among Hedge Funds - Yahoo Finance
+  Summary: Yahoo Finance
+  Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxNMExQWHFoekRyTTloNHNncnpMLU9WbUxIZ2xBZWFhS1ZHdGlvUENOV0lsakxTUkF1RE42Y1dIUGQyN3NkbndlbTVNa0I2d0N1SEQ3S1VyZ2ozM3lvQngxVGV3M3F0d3oxMEV3UElTc2pLWHVnTWwydk9wMHN5c0M2XzZrN2hNWWlxSTRVdV9mUFlCcTZxZ0dYNHNYZ3c?oc=5
 
 
 Markets
-- 3 Things To Look For In The Federal Reserve December Interest Rate Decision (NASDAQ:IEF) - Seeking Alpha
-  Summary: Seeking Alpha
-  Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWRwTzduR2xUMHptR25jdmJFVzNxM0ZTeXNXY3RIaVZVamtnOVdBa01QM2JWYWdrQ0FRSlpQdEhBRE9hRnVzSUlqakgxZ01fcE5MX0dCZ1BJV0JTWnVoSWRHb0VLM19hVWJIeHZfNzZfTGxCRERxdDVfNWtlbXY1VjZSeEJNXzAzQUJsRngxVVZQMVRLWWRXWk83OXdHbkJtcnhRb3hSOTk4dEs5TVE?oc=5
+- Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead - CNBC
+  Summary: CNBC
+  Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNR29lS1RHRDAtTFRSSG1KWVdnbjRPclo1eWwzNVNzeEtLY1JBNkVNYW10ckMwY1V6dk1lSnkyQWxOT2NCQTh1bGZBTHlFYWxEdkF0ZVVMOUl5bEN4VnlKeGNlZXY0Mzh1dVR1elRpSkJxNDRoLVV1UVctcVRLVjRBLUxKTUtnYVNfcjl0UXVB?oc=5
 
-- Trump Heads to TSMC's Arizona Plant Today. Taiwan Semiconductor Slides 3% as a Report on OpenAI's Revenue Rattles Chip Stocks - 24/7 Wall St.
-  Summary: 24/7 Wall St.
-  Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxQb0c1cGltSlUySlVYQnE3cFFmdkFGRU9HcjFORFdsMlpSVGtxbFZOQU9mTkdoZWRCcUJrYkVqQzNfTkZqeW8xN1VPSGZ3cDk2UWxZcFZXOW81cWpRaE15QnBlQWlfVTlPd2xNZTRNeFU4emxhb0pfTzFOTTZTMUFrb0k4dTNXOHB0bHJRTmltYUJDSkY4T21nMm1tbXJEMFhJdG93cUh0Sm4wMnAyTkFiNzByV2tzZ0N4LU5iMDdLbVJ3emFjNHlOYV9qUXVUSlZuc2Y0LXRjUDAyaWk2aHJROTFOZ0FZVHo3enNEUzZxMGdWZ2M3bnB0Ng?oc=5
+- Despite Lackluster Job Gains, Fed Remains Focused on Inflation - The New York Times
+  Summary: The New York Times
+  Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxNZU53MWZBX0tJQ3g5bFcwYmRhNVJMdzJ1bEVLSDVOTnFRWERKUGNUZWJuRThyZFRULXRXczQ3MFloUVpfY05TckdOMzBoeWJQVTZzeDRxUmRVRkhKMFMwYjZ2ZkFHdkpHUXR4T0tDQXhBb0lUQ3J6VmFQc05VdHpRd1ZHMUNPVlRfT2c?oc=5
 
-- Stock Market Today: OpenAI’s Big Whiff Rattles Tech Stocks - Yahoo Finance
-  Summary: Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxPN0hlaUY2a3djWjR0X0NqRm1jWnBvU0dYbDFYYklicGtreEtTcm9nWTVETnNPUHM4SUQ3UWwyd09UX0xsVS1mRk9iYVl5WnAtUDZSSkRweDJVaEFqbkZzZVNIUHBZVEd0THkwSU45Ulh3OFpldzFnRkhuRGQyeEYtSUp6TlMzdEtJMHhydWFTMkgtUENiU0pGUmtn?oc=5
+- VIEW India raises policy rate by a surprise 50 bps as inflation risks grow - Reuters
+  Summary: Reuters
+  Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFBHT2w1Z1J1SVlLdUxLemlyMUR6ZDZmNF9YQXdiTEVYN01GSFVXVnM3UEdwYzBnLUNtYTRhUFNGSGtMeHZwc2Vjem5LWm91R2JnQW1SNG5WUTZsMm9XU0VMZGU2cWlqbEYxNGYwRnpoa1dSZEsyMGExT1RLc1ZvcWUzLVIzRlZhTWR4XzViX1g3TXFlRUhucTM4bUZTR0RNZVNBZ2gxM0kyT0J0Z0FQTjFGNTB2ejhP?oc=5
 
 
 Travel / Boop Relevance
-- Trainline launches booking portal for accommodation - Boutique Hotel News
-  Summary: Boutique Hotel News
-  Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxOWndNSHIzRGlueW84b0ZoTlZQckMyQVpDTHB5VHFEaUFHZlNkaXY2eUdLRDkxNEhIcUJSV0drNFBqNk45cElyRTY1T24ySmJpTXVFUC1KYmktWi0teTliN2VtcllBaEQ1WklqR3dNNlpkQ01WS1VlbkhHWThVUlo2ODBKNHZITVJoVUpHZXdB?oc=5
+- Sarah Gilmore has been named Director, Government Affairs & Policy Intelligence at Travel Technology Association (Travel Tech) - Hospitality Net
+  Summary: Hospitality Net
+  Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE1Yd3U5dXl1MEZXTjZWWVFhOUpiRXVXNUY3ZmVUS0d6MnZCS1cxXzBqUTVQY0ZNV1dWQVRQSWtaNzFhT05tN3J0U2VIM0JSWm4xMExqNjEzU0VYVENlNDI0akdVckFuMUdrOG1YZEFPMm9WaFk?oc=5
 
 - Korea Launches AI Agent Marketplace and Travel Planning Service - Businesskorea
   Summary: Businesskorea
