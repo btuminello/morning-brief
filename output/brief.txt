@@ -1,49 +1,57 @@
-Morning Brief — December 05, 2026
+Morning Brief — December 06, 2026
 
+Chestnut Hill Weather
+- 31° to 41° today. Right now it's 41° and feels like 34°.
+- Around 8 AM: 34° | 2 PM: 41° | 8 PM: 38°.
+- Wear: coat.
 
 Breaking News
+- [Markets] Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates - MarketWatch
+  Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQNzdyVUk0TGxUQzZLUXRuSGh4MXZTY0dRWWJnZ0drVmp2RzBmaW13T214YTJaOURldEl1ci1faGRkWVFBNF82THFneG53ZF9oeV8wWHZYcVBrNmRLdTd3bzNOVDJmdWhtZEVkTno5b3o1ckdYMHd6NkFMNWQyLUJvajdPdHR6bDY3aTN1bmFQdW9ubzdiSTNFTXNOZmp0b04wR01PZXFnOFJQUGVwbjd3bkUzdlVPd2J1WDJxeFVGTk9xM0V2SzFNcFd3amZFUQ?oc=5
+
+- [Markets] Opinion: U.S. dollar rally faces a major test as the Fed and a key inflation report loom - MarketWatch
+  Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5
+
 - [AI] New York DFS Launches Inquiry into Consumer-Facing Agentic AI in Financial Services - FF News
   Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxQT05MdVB5OFVkWjJnWG1zTGlsNnhBSFFwcTRqY0hvUzBtMUQ3TEVDcXBpdWhuT2x4SnFXaVEyVGt5a3BWRVU0eDF2ZGNLT2hXQkt5SkRzdTNNZkxPRzhJTGp4ZUFwM0VHd19YRTg2SWtxNHNja2NscUZXRVc2UFhTUGtxM0IxTTZpanJHV1ZOQ1J6bGJMR0I1azNQdl9aaUZ0WkxYeDZXZGpGdlVUS252ZVYwRQ?oc=5
 
-- [Markets] Could the Fed be getting the inflation picture all wrong? - Marketplace.org
-  Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxQM0tadzRjZlgwejFPN29LbmFxbHJxNE1JeFZpUHZoLU1ZV2JrQXBfaFRneFdsazBINkdNblJoV01JTWpyamlEQW84dXVQTno4YjZ1NGFTUGVDLXlHdm9SS2tMbnM2cktvSm41c0FFbUJqYzR1UUY0ek1NTFBaMHBtM2dSb1QycjNJdURyUkhicjZZTG9CQ3Y0T19JcFZRUWs?oc=5
-
-- [Travel / Boop Relevance] Trip planning startup Gaidly raises pre-seed funding through Google-partnered AI program - PhocusWire
-  Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxONTJmOUhtaDZXMWZ5a29mN0JIZWYybzQ2SUZ6dWVYYUVCY1cySVo1UHl6ZVlWX0xVNWtDenpUcVJmOHNWQzFXY3k4c01KMzg1UDY5a01RYXBBMWVkZWctanNWdE1NNzVKSXZHZnd1OFBkNGRlaWlpOWZBLWNoS2V3Mkk4czJWeU4tWlZKYWZqR2JWd1N3UHRPTTJ0ZHJBemVTNFlHblhYVWhTb0NXLXB2aTNudDctMHJKT1hLZHE2VjNCR0NOV3JJ?oc=5
-
 
 Must Read Today
-- [AI] Consumer Tech (Nov 30-Dec 4): Nvidia CEO Admits Affair, Trump Wants AI Data Centers & Bitcoin To Pay More - Benzinga
-  Link: https://news.google.com/rss/articles/CBMigwJBVV95cUxNNEdNMGlhOXBnRGhvbnVrQ3V2eUFGUjkyWFhvZnZFUTg1TllGNHpFbDNLWVdmRnppc0ZKanZyY0k2US10aHJkMFpWb3dqTzRvbTlvblA2QjJjeVo2YnJNeDN5cVk3OUdXVW51VlhzOGlJb2c2Rzd2ZDlxelU0RHlNWUVPa0FxczRPajYzblpaMlYyNUtya0Q2ajIxLVlkUXdTRVNVRFpkUmhLUUhibzg0TDgweG5ZenRreHJpQ1JtVU1mWGgyR2pqbEw3TXl0MHpiY1kxV1RCRDFJb09fRklzUTM3bjdBd2tjMzQyUks1VVRhUE9EQVU3ZUgtS3U4bzhFTWF3?oc=5
+- [AI] NYDFS Requests Information on Agentic AI Oversight in Banks, Fintechs and Consumer Financial Services - Crowdfund Insider
+  Link: https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWDlmTlZkMkZtTDlKUVZFbFZ3N2JhcmRVWVlmeC13a2QzNk1OUGp1MHJNTnYwRnA4MVlDT3dxbHBZaFczZlp6d29fU0VCcnZ6WmFydWRqVklIQXh1eGszYUJicEFZN1BXa28tNnk4ejZ1SElPVk0wRDlJNkdYX21NZldiUWlZZkVITkh5cWpzODYxQ0NoVHBoM1JiMFhtUkp0SXR4WlExMm9QcmxLanowczA0Q0ZYSDdnTWRXTmRrb1I5cU9Za3QyOVdPUm02ei1rTl9XNTNnU1F3SmJCdzk0a2FTZw?oc=5
 
 - [Travel / Boop Relevance] Booking Holdings' travel startup Vayo starts booking trips with AI agents, even on rival Expedia - GeekWire
   Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNejNTdG1EWGVTMVNFMkI3SjJIX3NXOF8tbVd4eWk5ZXF2dnd2MWJZRVBMWGdZdW9TUEk3T1lsT1pFZDB0Sks5ZTJ1SFZULVhBQlNCTTdLOVBEVjM4d2J5WHd6WnhQVTJMXzNHVTQwWFhfQUxZcjgxMGZxMXVEUEczcGZnazQ4SG9McjIyblRrQXl3eExxcWFkelktV1VKQjdjR25MNzZiQVBCVWVxbVNQVUFQRTYtbWtUUnoyRWxuVzhrMm8?oc=5
 
-- [AI] Pebble’s $75 ring puts AI agents at your fingertips - TechCrunch
-  Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxObkFqWDYxRFFwT0phX1B0X0xvMnY2R1JVQ0hUWGo1TkFkT2V1MEFqV3lJUk9mYk1KbjZxMnlXTWo2Rkt3YWh0ME1HX3NzSnZrMkpPNTQxSFhaT05TazJYaGVBRlJSWlFac3FSVl9XTTMwUF9fd3ZGT0dQdUJobk9kVlVNaFRTZDZZOHl2bQ?oc=5
+- [Travel / Boop Relevance] Korean Travel Firms Turn to AI for Trip Planning and Bookings - Seoul Economic Daily
+  Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNcl9aRFI4TjZuMk5MMklEUUdYZW5tUVJFU2VFRkZZMGxIYk1yMGZYalFVSVFQQ09KNEhabXJ4aXNRWHlDR2MxMVR1WmpielVQR1lmVWIzbHJSX2tPZHJLbmJxQTRrMmpOaFcwVlMzVEFlQzl1RkNqSFZ1QlBPZU1KUnVDZVk1NXlfNlV3cDBPQlpIT20wbHFEY0ZB?oc=5
 
-- [AI] ‘Unified across the political spectrum’: protesters march in London to demand AI regulation - The Guardian
-  Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5
+- [Markets] U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market - CNBC
+  Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE52TDdqamQ1ZEhSSW82NVdwVmZXZE9QdzBhY09rNUtqdWNMUnZzQkt1OVB5SXptSGVTcW9Zb2JETUZTTXJQNjlWOWpqTTlvaVVFdUtueXl5UjdDTTB3UUlOWWRzNkpQRUlTY2EwenMxLUJBcW5y0gF6QVVfeXFMTWtiLWVYcWY3ZHZlQ292WGZLX05abkZwbUlSY1ZLRE11TXNRSm9xZWlyLUhPcEpYSS1wc281aXU5X1otSHNBcXp0cER1UFF5YURWOXRZTmd2bHhXTTBiQU1MTm1WSjl6YVdGTV8yZHpQTVVrb3F4SzU2NFE?oc=5
 
-- [Markets] 3 Stocks Riding The AI Data Center Buildout In The US - Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxONUxlYWZTNlFHZEd0cWpGUjJMME1oWkZkRDh3ZjgwV1hDQ1dKNTFnQThSTzlic3plUllnTnA4b0lLNnM4OFBpYnE4alhObHVQaG5RQ0tRd2dzZ1A2WWxXenM5ZXNsZElQeGtId1JSN0pHd3pqQmwzSUJtWlB1TlMxN1k5VTdWcC1TU2Fkb2ZkR1k?oc=5
+- [Markets] The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Yahoo Finance
+  Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWJzLWplQXU4dTk5allseUtxQkhjN2VkMkI1dFhMdG0tWm96YWtGNWdrZktIb3hZX2wwXzR5ZUxrM2xFYkpzWW5pM05CLVIwd2xvY05MbFJNTGp2c2h6d2N4Skt3SjA2WXBMLTNsc1YyMFhVQ3N5bFJySVEyUnl0RmZXNjBiWXFNLTNlYlVvNEMwTURsX1VpTlR4QlJsMGlEVnJn?oc=5
 
 
 AI
-- New York Regulator Asks for Input on Consumer AI Agents - ACA International
-  Summary: ACA International
-  Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxQVUVYZy04TjE4QkxQRVNCeDFkUWVHU2RBZDhIU3hOZ05GeHVIbkZMdlB3NXNlT0JsY0tPTXNHaG9LMERXYi1tbnlseGJueEVBLWIzTnI2a21LWC1GX3dlbDR3ZXlZWnlvTlZYaW1YRVJHQVYzcWpza0Z4dVBndk16SGR3NV9rblUzampyR1g5MEp6RjZPS3M3ckFR?oc=5
-
-- An AI Agent Just Hacked the People Who Hunt Hackers: Your Perimeter Was Already Gone - HackerNoon
-  Summary: HackerNoon
-  Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTFNpa3JRNnJaVVVabGlvYW52enlkRXQ0MEZySmV1NU5NTmJqd3hGTW5LVmRoS0tMV2lhSkQ2QUx4SnhhY2ZoS3V4WUh5VUNheUpoSG1wTkQ1RWVYc0oyRGNHbTd0TThVUTNXVkgxNjd0RnNmcVZLTERlYkZaaVI4eC1UTUxvQnM1YkFPbjFOQm4tZV9EM1Zhc3hIRV9tSjRJaXlON0huX1Z4QQ?oc=5
-
-- 5 Most Popular AI Infrastructure Stocks Among Hedge Funds - Yahoo Finance
+- Artificial Intelligence Stocks Are Crashing. What Should Investors Do Now? - Yahoo Finance
   Summary: Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxNMExQWHFoekRyTTloNHNncnpMLU9WbUxIZ2xBZWFhS1ZHdGlvUENOV0lsakxTUkF1RE42Y1dIUGQyN3NkbndlbTVNa0I2d0N1SEQ3S1VyZ2ozM3lvQngxVGV3M3F0d3oxMEV3UElTc2pLWHVnTWwydk9wMHN5c0M2XzZrN2hNWWlxSTRVdV9mUFlCcTZxZ0dYNHNYZ3c?oc=5
+  Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxNZDNiMFFudTJYNWh4SGtOQ3FNRmlOYnk4OG9QcnhnY1d5cC1KZDVWT2ZOUzRrc3Fxc1R4S05IR3FvQlNiSnYyNUJlZG9WZHZLTmR2OEVBUE5rSGZoVXlqX2pDU1pNS1RxLVVTZFpHbm1YVVlLdF9nbGVXZlpqXzhrQml4RG80dWJIa0xrWkZ2di1ZVERHcDdCNXczYWRuZVUzSUp5VjVBS1BnUGZTT3FkODlJOEw?oc=5
+
+- Microsoft AI CEO Mustafa Suleyman warns of this specific type of AI agent, points to his 3 years old pred - The Times of India
+  Summary: The Times of India
+  Link: https://news.google.com/rss/articles/CBMi1gJBVV95cUxPUU1PeVJiVzlBd1M3YUx3OFpKS3BQSGk0Q2hrclFyZ2FVU3JkMnp2LUoza1R2Yk9LTHpxSHZxblFJM0t6Q2Njc3dQYTJVWENQc1dsWVVlY0tjYUtTNHpVQ01MN0FMY3pkamdNVTZGZDBvTFZOWnBvZlZjb183QUpicFI2ZndYMHRzM19fRlhra3pMSzdNdlNkcDkzUUxMNk1FLVI4MnBnZXA2R193d0N0WjNNUUlWVkV2S0NPNVJVbl81VmE2QklDMzhBMEkyVko5anpFRWtKWTBDckdzQnZYdzRQem5PMk9pblZoSjVIdk1lR1d4cWpHMWxoT01MME5ZTVJnbGJuSjZRTGRVZXp5YUk3cS1VT2wyYmxnVlpUZEFza2JuRVNOUnBkZE9QYmNSSzF3UHFpekw5aFZCRzgxYkVweWM0OV9UdEZJM0JWcmJBVTRxZFHSAdsCQVVfeXFMTVRpSWh6c2tvS3cydmV0LVVTc0E0VGFkLS1FaGdpVkRfajRocjBMZFNOZC10LWtDd2xnckZzU2phTE9PUEhvc3ZUcG9sMlRFUkN3WXlRSV9QV0VqR0ZzRmMyY09NekVoa0F5ck85NmN3MmNjaGRSd2QyeHhKYklOTGlWdl9pOHZQdUF5cExGbkpCQnVjczRTZ0lHaEVXdURKcG5GZUJxanhoRTVBNzhhT1BWSDRjNDVMdkdwNldDMkJoVVl5bGtMNFdOX1N5blNRUUJ4V2dqd2FHbW40OFVpUVNDTTJhS1dXVEdhVkJRZ2lzTmt1VlYtODczUndISHAwTjRKQUFnS19ORjVNMUtKZFgyOVY1QTRuNTJlWFpEVjFTVHZuOWlPZ0szanpkcFhPTHhTN1J0dW1QZTJoU2dNekJWMFdRVmlhczF0V2REbmhMYWl3b1RSUG5LQjg?oc=5
+
+- ‘Unified across the political spectrum’: protesters march in London to demand AI regulation | AI (artificial intelligence) - The Guardian
+  Summary: The Guardian
+  Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5
 
 
 Markets
+- Fed expected to raise rates again this week, putting Warsh at odds with Trump - The Detroit News
+  Summary: The Detroit News
+  Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeWU4Z0lIUTB2QzhjTmROeWVuRTRTTnctRWhkcC15XzdDTnA5SlRxbXZVTG03cUZYU3pLd0doa0xpUGhjcjdncGt3cW1nYjM3MkZQTC1OZGwyRF9zbmxLcjdsc0JodkF4clhmbnFYSWE2dWhBNjk0cDktWUdhQWdLTzVFd0pXQmFRWjRfWFF0U0lUUXpaRUY5cndOeXRuQ0RTTV9yanhDaXdxYlNRb01kUXJEVnZlWEN1NEhpdzlPdGtzcXBVQ083SWtvXzVaLVFZ?oc=5
+
 - Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead - CNBC
   Summary: CNBC
   Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNR29lS1RHRDAtTFRSSG1KWVdnbjRPclo1eWwzNVNzeEtLY1JBNkVNYW10ckMwY1V6dk1lSnkyQWxOT2NCQTh1bGZBTHlFYWxEdkF0ZVVMOUl5bEN4VnlKeGNlZXY0Mzh1dVR1elRpSkJxNDRoLVV1UVctcVRLVjRBLUxKTUtnYVNfcjl0UXVB?oc=5
@@ -52,23 +60,19 @@ Markets
   Summary: The New York Times
   Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxNZU53MWZBX0tJQ3g5bFcwYmRhNVJMdzJ1bEVLSDVOTnFRWERKUGNUZWJuRThyZFRULXRXczQ3MFloUVpfY05TckdOMzBoeWJQVTZzeDRxUmRVRkhKMFMwYjZ2ZkFHdkpHUXR4T0tDQXhBb0lUQ3J6VmFQc05VdHpRd1ZHMUNPVlRfT2c?oc=5
 
-- VIEW India raises policy rate by a surprise 50 bps as inflation risks grow - Reuters
-  Summary: Reuters
-  Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFBHT2w1Z1J1SVlLdUxLemlyMUR6ZDZmNF9YQXdiTEVYN01GSFVXVnM3UEdwYzBnLUNtYTRhUFNGSGtMeHZwc2Vjem5LWm91R2JnQW1SNG5WUTZsMm9XU0VMZGU2cWlqbEYxNGYwRnpoa1dSZEsyMGExT1RLc1ZvcWUzLVIzRlZhTWR4XzViX1g3TXFlRUhucTM4bUZTR0RNZVNBZ2gxM0kyT0J0Z0FQTjFGNTB2ejhP?oc=5
-
 
 Travel / Boop Relevance
+- Trip planning startup Gaidly raises pre-seed funding through Google-partnered AI program - PhocusWire
+  Summary: PhocusWire
+  Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxONTJmOUhtaDZXMWZ5a29mN0JIZWYybzQ2SUZ6dWVYYUVCY1cySVo1UHl6ZVlWX0xVNWtDenpUcVJmOHNWQzFXY3k4c01KMzg1UDY5a01RYXBBMWVkZWctanNWdE1NNzVKSXZHZnd1OFBkNGRlaWlpOWZBLWNoS2V3Mkk4czJWeU4tWlZKYWZqR2JWd1N3UHRPTTJ0ZHJBemVTNFlHblhYVWhTb0NXLXB2aTNudDctMHJKT1hLZHE2VjNCR0NOV3JJ?oc=5
+
 - Sarah Gilmore has been named Director, Government Affairs & Policy Intelligence at Travel Technology Association (Travel Tech) - Hospitality Net
   Summary: Hospitality Net
   Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE1Yd3U5dXl1MEZXTjZWWVFhOUpiRXVXNUY3ZmVUS0d6MnZCS1cxXzBqUTVQY0ZNV1dWQVRQSWtaNzFhT05tN3J0U2VIM0JSWm4xMExqNjEzU0VYVENlNDI0akdVckFuMUdrOG1YZEFPMm9WaFk?oc=5
 
-- Korea Launches AI Agent Marketplace and Travel Planning Service - Businesskorea
-  Summary: Businesskorea
-  Link: https://news.google.com/rss/articles/CBMidEFVX3lxTE1lZDNZTlkwNi1LNmNIV1RmVVRsdWNXQk1JOUxTNTB2blR5cFpyWEdkVWNCY203SWtKZzNoM3M2R1puQUpvOUlLRmgtc0lKRklWSnBkNWNGZmhiZk5rTmYtR2lpM2FtbVRQR1ozSFNvOWlRcnhC?oc=5
-
-- 69% Indian travellers use AI for travel research; digital platforms shape bookings: Report - Social Samosa
-  Summary: Social Samosa
-  Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVTZMSTJQVDRzemhHOGNQNmRkRm5DY0ZHRkN3eEdtOTJiU1JDM1ItNHo5MlIwOFBvV3F5a2xwMzhzenNweXFSTHZSVm5kSDhjLTAzQlZYdm9IZVJmTnc4aTYtSUpZT2RjRWJzeU84RmhWR3NDWTZSTU54cWN2ajhCbFNrdVZhdW5UcUlmR1RSczNTYnlXYkZwM2hMVmp6aHIzMlpDZ20tU2RBd01aeGdTMmE3ZDlNeHRVTjlneEFkWVhFODjSAcMBQVVfeXFMTVU2TEkyUFQ0c3poRzhjUDZkZEZuQ2NGR0ZDd3hHbTkyYlNSQzNSLTR6OTJSMDhQb1dxeWtscDM4c3pzcHlxUkx2UlZuZEg4Yy0wM0JWWHZvSGVSZk53OGk2LUlKWU9kY0Vic3lPOEZoVkdzQ1k2Uk1OeHFjdmo4QmxTa3VWYXVuVHFJZkdUUnMzU2J5V2JGcDNoTFZqemhyMzJaQ2dtLVNkQXdNWnhnUzJhN2Q5TXh0VU45Z3hBZFlYRTg4?oc=5
+- How Technology Is Making International Travel Booking Easier for Filipinos - The Manila Times
+  Summary: The Manila Times
+  Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxORjBORVZyX0lNU2tralFMcVJybDlYYVR6TEQ3R3dfcm5rTENrOXBSTF94ZUNzUGo5TmFRbWZuTVQyNWhuWmxyMFFLbUJsX1pRNFN6bnNVSnNWSHZXcFVWNEl2NnQ5SzhRTlhjUFFVQllmV0ctYzdPN1djeWhnWXROYWs0Rmh5M3c1V0tCLVdGYm5FbWhBVGpod1N3T053ZzlDOHM4VVl4ay1EVTdNc3cxc2J3cXFyMnlPdkpzSjZGS0kzdUVnQ2tabkFUeThDUUNyVTBOX0pDNXFaZHM3b1HSAeMBQVVfeXFMTnpwQWFPaHVGMGRpbEViS1o0T1FMVWVVU21UaUpSbmlad29DN2FYQm9kdzFHYnBqcHJkUlZhWmtTUlBCQ3NDZlJTdUgxTWJOVTMwNFpNV0tBSUpXdHo1dlpMZFlGaDR5TmpWeWIyTlJZZVRmVThQWVIxSWloWVVDNmV5RUhNRjA3MTRUalQxRTZtZjVfaktoYmZTQzRHXzdqalc4d3NpWkJsdDZlaTd5U3dFSFktNldIT01zNE54S0FsZDJ1c3FXTEdXSno5cUkzMTBKbWV6aXQ0YTBpX1VXT29IUUU?oc=5
 
 
 Bottom Line
