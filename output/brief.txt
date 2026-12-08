@@ -1,67 +1,64 @@
-Morning Brief — December 07, 2026
-
-Seattle Sports Today
-- Seattle Seahawks vs Dallas Cowboys — 12/7 - 8:15 PM EST
+Morning Brief — December 08, 2026
 
 Chestnut Hill Weather
-- 36° to 66° today. Right now it's 41° and feels like 31°.
-- Around 8 AM: 58° | 2 PM: 56° | 8 PM: 40°.
-- Wear: light layer, umbrella.
+- 33° to 47° today. Right now it's 40° and feels like 33°.
+- Around 8 AM: 35° | 2 PM: 47° | 8 PM: 38°.
+- Wear: light jacket.
 
 Breaking News
-- [Markets] The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry? - MarketWatch
-  Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5
+- [Markets] Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus - Yahoo Finance
+  Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5
 
-- [Markets] Stock market today: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower, Tesla stock sinks - Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYm1BR3NDRjBwOTNjTWRwU3l0UGxxY0FXVEtza1pWMklUb1E1bjhMVzFHWk9tVGN6ZUJvMUZyeUpVUkFPWDJ1RTMtMzIzNDg1SHQzVzZMX2pTSC1iMzNTVlFoMFR2WEhyYjBsV3UtdmdnZkdpdEI4YWZ1SnZBNXpINm1MQzhfNnN3bWxWLXU4a1V2ODNmbGpzOVNIa0xlYlVmamFYc1JPMnI0Ym5neGo2c2ZEMUdOZmluWlpUOHhZeEpYV3Y3MnZSTzh1bGlIUWdXZWttbDF3?oc=5
+- [AI] Article - New CFA Poll Results: Voters Don't Trust Agentic AI - Consumer Federation of America
+  Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxQWEFsbXRPTWJweVVSUHhvd2tCZVlmRVo4OVNPWHVnWmg3ZDAtZmlDWDEwcVlaQlpYQmpmZG5GelMzMWxQRFpyZUVaVkthbGItNl9hZ0hOQzZsTno3RGhySGZ2WXFYLTFySFFqcV91X052alJWQVg3S01TU2xuTXQxWDlpNXpjY2M5aDFBTUNKU0MyS1pKQWc?oc=5
 
-- [Markets] Trump insists Americans face no inflation and that the Fed killed the housing market—calling for a ‘giant’ cut when Wall Street expects Warsh to hike - Fortune
-  Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxQZjM1a0VXbC14YWlFc2xuVHFSb1BXNTRETm4yZ1Z6bkMxRmtRVGJGZk1mUnIwRXVZV2NuenVHcWFiUnBjVUJKOFI4dkhsR2NBWTcwWHlWUHZkVTZWUEN1OXREYXpIRVFZTWJBQWZna29NRE4zVmRhUF9kcmJBYXkxRS10TEZ2bUxTM3VTdnJYT3Z0QQ?oc=5
+- [Markets] Stocks inch higher in choppy trading; US dollar up before Fed decision - Reuters
+  Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5
 
 
 Must Read Today
-- [Markets] Stock Market News, Dec. 7, 2026: Dow closes down by more than 300 points, S&P 500 and Nasdaq fall as selloff in Nvidia shares pressure tech sector - MarketWatch
-  Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw?oc=5
+- [AI] New York Department of Financial Services Issues Request for Information on Consumer-Facing Agentic AI - Inside Privacy
+  Link: https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdjdVNkJEVkJPWElQbUJJUmJKZnoxZDZ2MnY4WHA3S3ZETmdHOUZrVGR6VVZFaTU2SnlXMi1rNTAya2lRRERVTkdBVk1Gdld0Ylp1QmxfOHRScDNabURpZVFjNkthbWliOC1xcXp4UUNpb3N6d3ZBUnYtbGh3YlU5cnJyMG9pc2JwOWpyeXZhWUNKSXAwV2ZxZndiUE9UOUk3SkpvN0RxRlZiSWxJd2RoRmMtdmZYcllvN3R6NWF5eTNHMDBPMU1WWUlPdkl6U295Q1FfNzZab21GcnpqbXc1WU1hR095M2JMX2l6a2Nn?oc=5
 
 - [Travel / Boop Relevance] Booking Holdings' travel startup Vayo starts booking trips with AI agents, even on rival Expedia - GeekWire
   Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNejNTdG1EWGVTMVNFMkI3SjJIX3NXOF8tbVd4eWk5ZXF2dnd2MWJZRVBMWGdZdW9TUEk3T1lsT1pFZDB0Sks5ZTJ1SFZULVhBQlNCTTdLOVBEVjM4d2J5WHd6WnhQVTJMXzNHVTQwWFhfQUxZcjgxMGZxMXVEUEczcGZnazQ4SG9McjIyblRrQXl3eExxcWFkelktV1VKQjdjR25MNzZiQVBCVWVxbVNQVUFQRTYtbWtUUnoyRWxuVzhrMm8?oc=5
 
-- [Markets] Will the Fed Raise Interest Rates This Week? - Investopedia
-  Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVk5SlM2ZE4weHhEejNFWUlLWU5uYUR1dVozVlVGTl9hWi1nclkxWFVubVhlZ1JVb1lqc3U1OWxIN0hDSUJfZTN0OE1QMVhmTlVJUTBpSUR2bzQ0TVB3ek9CdVVKTTNHZXBVczJxeDVMcjFHd0ZDNlVCa25aWTdTNG1lbnB5RUktektwa1FMSGZxcGwtQkp0cjd3bTJrNWxpeGFmUEExZUZCYlU?oc=5
+- [AI] Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue - The New York Times
+  Link: https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5
 
-- [AI] Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3hYbzl2NTFJRENPSlNVM3g4WDgxTEpxbXVZVjc3NHBLcDkwUWZRbENkcExtRk9sVzFIeWJqTGFyMEtkS1NRZjhCaTlYaVZWZzRUYXh0blYyS25nLXV4WW9KcWx3QWxyeVctaGtkWXZGMC1fbW51RU9maFhndVFDVGJBLXpyemtaS191Rnp1X25QdTRiTDFtX1hHVWp3YW8?oc=5
+- [AI] 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories - The Hacker News
+  Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE92V1A5VEhUYnA5dDd2dlVWeHQ0SmVFVE5mR25ad0RBc1pqUzg2ZDBEZHlXeEpBMFk4eHJObmRLcXRHWWVpbjJHTVlzVlFxU1RGbVhBNHhlek9qNGF1V1JzUHpETTdiaTlpVnBPenlEbXdscldVWkJ2bzhiTmloY1k?oc=5
 
-- [AI] Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable - Reuters
-  Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5
+- [AI] Principles for AI Agents Accessing Customers’ Bank Accounts - Bank Policy Institute
+  Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1ZjVHRoVlVCUW5qWV9zdXc0UHZLVlJ1RjloSndYV09JOUJfOGJ1ME52OUc0c2lSX3hrTkFtd0gxY0FZajlHcllNSW9UZTBCMWxKVFNEbTl0a0IySnIwZ3F0TjJDYXMyMnNwMFFYa1I0b3NITk5RS2ppMFlKZXM5Zw?oc=5
 
 
 AI
-- Nvidia, Microsoft and OpenAI partner to enhance AI agents: report - Seeking Alpha
-  Summary: Seeking Alpha
-  Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPM1pob3ZNQkRoMVhjU2hVS3I5eWxjZVRsZElZdTlEU1B1WU14VDJnOExhNFpJRmw5VEpIT1BXVDlmWWM2RFFoV3hhR3l6Q05kYmk2RXRya2tYZVNGQWJNZEJORzNWbjlwZ2pITFRaWEdmT0k3S0pDWGhhM2QyUWt5T0dfSUgzOXNyU0xCUmp4eFczQno3MGt0UmlKd1d4S0RURjVn?oc=5
+- Ping Identity Expands Identity for AI to Detect and Control Agents Acting on Behalf of Consumers - Ping Identity
+  Summary: Ping Identity
+  Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSFI5d3dEMDJLRkJub0o0eVpCYm95cDJxQldoYkNLaGpwWFBDQU9kai01M3hQbGdzV0JTRjQyN2hXdTVJc2c2YUJnVDBJckxGa1ZPWVV1WXRzS3lzNkJnbDh2Z0Frem15M1BMbGJBTkJHZXA3aml0SXBQaEtoS3VINVVJYlZQa1NpZFVOdFRpSWp4cjR5UGJ1VDhxb3lPNFltdFJGc1lKa0tKQTFPdGxXdTQ4UVo1WFFROExvS0JUYmdkOXo3NkFCeUE5OTRxekJ5eExIUQ?oc=5
 
-- Enterprise AI spending exceeds budgets by 24% as agentic adoption grows - Beinsure
-  Summary: Beinsure
-  Link: https://news.google.com/rss/articles/CBMingFBVV95cUxNd085YnBNWXU4ZzB1eEc0R21IdzNXWFFZMHV0Y1ZrV0ltazdlMmNXb2daRW1uTVZRM1pYOGNINF9iOTViSzE0RWdkbWZCNjg0U2ZkMUhpTUZGQ2hKc1hTOTVZNmdnRk50Q0t6Z05BWG95TEpwNEltUWYtLVA2czRqQ1VUS1oyU1pWS3dHcExJY1JXN3M5UUVzdTBBMUpuQQ?oc=5
+- Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’ - Breaking Defense
+  Summary: Breaking Defense
+  Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxPeUZQZWxRdXpEV25ZVU02aTFQRkp6N3NhdjhucXQwU203LVhtTTlHbTY3V0lnam94T3cwSEJRQzRNdWRzaXp3TFJpQWlHSGtibEJvMWhxenBpc3VWTmF0WmlsN29QUVlIaW1waXJQaEVCUS1wZ1EzMEpjMDBjS1FHYnpCMi1xNXVKOUNvQ183cjVoMmgtT2M4VWlaX01Ib1dwNEdSSUN2RzVGVjNvcUxLNlFtR1NGazJpUXpwUjZUX1FFeU1WVHE0?oc=5
 
-- AI employee startup Viktor bags $100M in fresh funding - SiliconANGLE
-  Summary: SiliconANGLE
-  Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxPRjRkMHBldWpHYTF6eVF6T05uamozNkV3Q1JNU0FuWC1VenlaUWZkVmE2SWxsMS0yWDUwM1U3d3U5NDVLODFrM0RlclJ4ckZhdWxSYTFmMzc4SW1uTzhWQjBVa0otMUV6a3E5bFBIakdwaGVSVk9vOWQ2VUVaZW5UUUJPandXSU9RdmVLbmlyMWZiLUw1?oc=5
+- The Next-Gen Answer: Containerized AI Data Center, a New Option for AI Infrastructure - Yahoo Finance
+  Summary: Yahoo Finance
+  Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxQUlRmbXRrRFpoT3VMcDkwS3hFNlpfZEMzSXJKYTU3b0NkMU9paC15ZG54c05nbENxU3U1bkI5TGVuTWdOY1E3ZmJ1Q0xnbTJGMFBQdmFYc2lVd2Vqd2JDX2ZMeHpzbjN3MVFZZEF3WDlWdDI0XzJpZzhnb3pEUHdoMEtjMjF6WFNiZVJHU0FNWmpXLUpNTVlBb1pBYUc?oc=5
 
 
 Markets
-- NY Fed survey: One-year inflation expectations slide to 3.5% from 3.9% - investingLive
-  Summary: investingLive
-  Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxQYWp0d0NmeHFtTkRKVlBfTjU5V1ZMVkFqYzZnR2NGZlc4VDN1VEcwOXZ6Q0xwU296SjdiR0gtckRzZ3l5YnVGc0hhMzZRcnphejlKeGFBM3dURjhjcUtVNWh6bW81Ymd1QzM2SlBiUVpEOE9vYmVYV0UxQTZVa3VrdnZPV2FyX1pRZENKcVNQcGRQWmhmUFNoMmRqdWxLOGJx?oc=5
+- Nvidia put stocks on shaky ground. The Fed could add to the pressure - CNN
+  Summary: CNN
+  Link: https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNk12bTRXZlUtN0RMMmgtaTB4Y190MDJtcy0ycUJFdnNiNXRVNnRhRFo5N0lqTWt0S3ZQNXpYVkxianBfYkstTExsUF9IV1dEeXlEdHJoYkJaLUNla181MzZUNWxvNEh6N0xNaw?oc=5
 
-- Most Gulf markets gain as traders weigh US-Iran talks against Saudi-Houthi clashes - Reuters
-  Summary: Reuters
-  Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZE1kemRCSnF2dWRvNElCckVFeDZtRkdRM0tXWlVxNXQ2OGRFdm5DaTV6LW5pbTBDaTFmQ1UzMEdYUWFIQUc1VndPQW1LSkxDdWJaVjktZUZ6bXlHVkR5ZDE5cmxQSkRrNWVNX25ma0dzMjNiVG9tVUw2Z3F0cWd4cktDV21NNE9oeFJiSHBJWU5OMEg4Mk04NjNxT0dRc1lqRzk2NTNzUGE4UU41V1M1SnFDLUs1NWV6blJSTWNkVW8?oc=5
+- Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher - Toledo Blade
+  Summary: Toledo Blade
+  Link: https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaEN4UVIxOWtjNVBXRF84a0ZfanhlYkxiSXBhd3VOY0c4TlRrclJESEVBVU1xTnIyLXNUeUk0cHpmT2kybDFubUhYNlpGRHU0Um9NTm8zZVM2R1BOX01QNnRQMWNWZHJiamF1MHRaa1Z1N2k4d0VuN25UYmlSdHJYTEg3THd4eTN3U1o4N0Z5NVJkeFBmRk5pVm1nQ3psa3YyQ1Z3WE5aVlYzSE9iR0RmWExJZF9xUk4zVGh5c0Q1WERuQW9ZUW1jWTJSZmh0bWpkYnB6RkxR?oc=5
 
-- AI worries pull down stocks again ahead of Fed meeting - Yahoo Finance
-  Summary: Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHR1NWtlSkE4WGNCb3N0ZGs4YU5sLWJtUWswTzMtM1Q0SDRlLWkzUEVyY2hWbF9BMDJhR3lkZEw2MzdzYjlqMkI3N0xqaDc4MUlxMm8zclVNd2JlSmItRDhTbGptQTYyLWlNRjJYV1ZvZ1BEUlMybmUtYUNtNEYxUDZ2d2JncEJfSm5iZ2k5UkxVMTlhcnZ6dE53VlhFQ1Y3UFZ3?oc=5
+- Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher - Los Angeles Times
+  Summary: Los Angeles Times
+  Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxPTnpkdUJlaUtwblhCenZXUXc0Vkg3MHprSVZEby1GaTEwTEhwYXVicjYwRnhjeDhXNjZlaWV6LVkyY05Zb2JoMkhBRndfVW5OM3FfaE5oNFhMR0RtbXkyb2RTVHBLQTVaTmRWVFp1ZGlURWs5U1FGRmg3dEZuR1psMS1rSmcxcTJFYjZUY3QwaC1sZWJnTFdCQVhkcHRwZ1BxVHNkN3dDQ0NLb3NvSEE?oc=5
 
 
 Travel / Boop Relevance
@@ -69,13 +66,13 @@ Travel / Boop Relevance
   Summary: Travel & Tourism News Middle East
   Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxNNWlVR3Q2eXVVejZRXzY1Rlc0NFA4d1RVZkVrZmtHci1ZTUowOElxaWFTUmVhUXZ0al8zY0pvVTJhbVRzdVJhNm95aDMxeV9fSEczaWFKT3ozRk9HYjNXeGZxZHNhODdENzJJWC1Rc3BzVjJuWG5JamdqcUlGRkRyWUJpRE12dnAtTGhUUnp3eWxxZUJ3WmpiUW93VTFISHhRNDhNeGFGUVZFR3VMRjNQUTFtbXRNWFpwX2lhVE5R?oc=5
 
+- Sarah Gilmore has been named Director, Government Affairs & Policy Intelligence at Travel Technology Association (Travel Tech) - Hospitality Net
+  Summary: Hospitality Net
+  Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE1Yd3U5dXl1MEZXTjZWWVFhOUpiRXVXNUY3ZmVUS0d6MnZCS1cxXzBqUTVQY0ZNV1dWQVRQSWtaNzFhT05tN3J0U2VIM0JSWm4xMExqNjEzU0VYVENlNDI0akdVckFuMUdrOG1YZEFPMm9WaFk?oc=5
+
 - Travel Tech appoints Sarah Gilmore to lead government affairs and policy intelligence - Travel Daily News International
   Summary: Travel Daily News International
   Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPaDB2bG5DVEhzbF83YjhRSHI1eHhKSGlKNFNvaUw3aFpvU0RvY3JDbkduZmxreFV2VHJaMEV4RE40eGlfVjU0VUNES0FsbERvYWwyc09xQzc2NmltWjExWWtFZXBXMm9DR1RGU3hmS3p6YVBORzJDbTJ5UWt0cVhmd3lnZDdWdW9EdmF4clpQWVpKaHhMVi1tX2c0eUdLMy1vMkxn?oc=5
-
-- Airbnb vs. Booking: Which Travel Service Stock Is a Better Buy? - Yahoo Finance
-  Summary: Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2ItLThocmpvNktnRlR4anZVNGtiSnpxM0d6ZC1jVWdyZFlzNTc3bllhRFVydGlfbWV1UW0ybi1sektfN1djR2NZQlBCenBkN080NVF4Y0tHSzExMU5wc2prQlhSOV9wZFplbmpXSmJHVXpqMGNRMklvdHQzWkI3VmJ3dzZoUFJ3LWNjYXo1bE03TFpuOFZIS3dpVQ?oc=5
 
 
 Bottom Line
