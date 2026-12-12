@@ -1,78 +1,78 @@
-Morning Brief — December 10, 2026
+Morning Brief — December 11, 2026
 
 Chestnut Hill Weather
-- 26° to 48° today. Right now it's 31° and feels like 25°.
-- Around 8 AM: 30° | 2 PM: 48° | 8 PM: 35°.
-- Wear: light jacket, layers.
+- 31° to 46° today. Right now it's 34° and feels like 27°.
+- Around 8 AM: 33° | 2 PM: 45° | 8 PM: 37°.
+- Wear: light jacket.
 
 Breaking News
 - [Markets] Stock Market News, Dec. 10, 2026: Stocks Slide After CPI Data Cements Fed-Hike Expectations - WSJ
   Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5
 
-- [AI] Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq
-  Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxOOUVZTEFqWWRUQUFQQkZObTNwbE83aVJqZ2J1WDNQVU9IaVBsUEJaNnZUN2xnajZQc3FaWlBMQ1l5T2dPSVFPU0Jvak5DT2ZfUUN1aXZfVm9jUzR3TEg5OXZRSVpVRzdsNGVKMlIydVEzY19xY3AtXzdvQ0VNS2hKdWgwLTBvS0pGUWpySmc5aHUxdFdWMDhLNg?oc=5
-
-- [Markets] Stocks tumble as investors fret over inflation and interest rates - Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxNdEdYMkRmSGU5bVQ2Z0tfRklUX1pHSWVjNXExZkc3OU1UdV9fZTVvWEJlSldaUE9kckFNSDNmZzZTQzV5UUJ3VDZNbTRXRVZTNzQyMWdwT0xzRERySk1XX3JwZWNKeXZBWUZEZWhpLURjQ2ZfMWI3aVNRdUdaeWRqcm9NYTJwbFVQelpLZ1ZaR2lXTm5BQlJ2Si1oektkWkU?oc=5
-
-
-Must Read Today
-- [Markets] U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears - WSJ
-  Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVJUSE9rVWhfcGY5Ny1HMUNCYmZoNkhycVFlSHk2bDBEWFlqU0gzaUVoSmQ4dEpMbktwc203NF92bjNVUlY1cElZalRzeWpxczNnM0hRSHhFZDAwUWhTaDFOcVhCMFBJdjJnYmtMNkdyTm9taVVEcnA3ekN6dVJSQlRhcmpsbHV2dGtpZ244QnFhVDA4ZGQtSjFwdDI3cTBLQVE?oc=5
-
-- [Markets] Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates - CNBC
-  Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5
-
-- [Markets] Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjJ1bTliMkNhTktGaFdRaHE5eU45eEsxUGc4RWxfd05KRGpKNUZ3WHNQdldheXFRU3Uxbkp0UGkwbHlkUkprUk1JbzhoNG1JSVhfMDFuUUhSR3kyQUhwanRBd0FPWU1XQ0ZhQmxPaVQydndFT0pKTGtncXFDNDNNYzhFOXFwX2d2N0xadUtZeERoN2ExUU5lNkNHWFhaZElXOEE3T3ppa1FFQ2R5NUVqTVNoWEMxOXk0eTJJbUp5dl9xMmxQODg3d0hoR2hHWGFlZGlwNTI0UmVaU2c?oc=5
-
-- [Markets] Stock market sees major selloff amid stubborn inflation, higher interest rates - CBS News
-  Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxOTFNackVjQ25PWkZVUGlLNzhBNnU4NUVRa3hqX1EtbGoxM1N2anJOclRIXzk0Ny0zTlJnbENrY0M0X0N5Z1hOMFR4ajR4TU40SHFWakFLU0tzbnRGbnJOclZqMDVIOEhVcXBWMzRjNmRoSEpLbGl2Y0drdWhtcGgydmR5MTdhX242dXpMQWw2SmNOM0JweXRxcWNNWXZ4eUM0cjFDUUp2Ui1zSDgt?oc=5
-
 - [Markets] As NVIDIA & Fed Rattle Markets, Buy These 3 Earnings Growth Stocks Now - Zacks Investment Research
   Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxPUHQ1SkhJTnAybzhycmRuc0NTQ04zd24zbHR6cThkanZXbk5scWNGT1NNWXlvSVhBTkFrTVMtQ1c0YTNmdDBKZzQteDdBb0dCcHBZNTdTUHptNTBwcDNNMjMzek5aekZ0Z182aU1hb000OS0yM3dMNVJiQ1E3LXJzVlZMcHRHOWx5WVo0QnFWaks0MTROU1ozTFNrUGV2dkJjbzJzS2VWVjhUc2NZ?oc=5
 
+- [AI] U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears - WSJ
+  Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVJUSE9rVWhfcGY5Ny1HMUNCYmZoNkhycVFlSHk2bDBEWFlqU0gzaUVoSmQ4dEpMbktwc203NF92bjNVUlY1cElZalRzeWpxczNnM0hRSHhFZDAwUWhTaDFOcVhCMFBJdjJnYmtMNkdyTm9taVVEcnA3ekN6dVJSQlRhcmpsbHV2dGtpZ244QnFhVDA4ZGQtSjFwdDI3cTBLQVE?oc=5
+
+
+Must Read Today
+- [Markets] Stock market today: Dow, S&P 500, Nasdaq rise as falling oil prices offset AI jitters - Yahoo Finance
+  Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUU9PUjV3dUNIYlQtUTQxc1poYmtTTnY5Rl85V0d6MG16X2o1S0dzRTNFSVdHZ3pQM3BMaDQyV09sS2tfMy1QaTUzU2xaQVVQWUNLQlNuWF92QldfVzlBRkZhUXJ0TU03WUd2S0Z4M0NJTi1GTWZXeWlfMVdVWGlQclhMTDcxbnA0T3NjVTh5QUVRN0dySlBHSFBNMXdVVzhYUzhkaUtLdkFESWNwcFlXd3JKbnZFaElydEY4U2JrUkRmQmNjU1R4b2hfaGJFbFl3?oc=5
+
+- [Travel / Boop Relevance] Booking Holdings' travel startup Vayo starts booking trips with AI agents, even on rival Expedia - GeekWire
+  Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNejNTdG1EWGVTMVNFMkI3SjJIX3NXOF8tbVd4eWk5ZXF2dnd2MWJZRVBMWGdZdW9TUEk3T1lsT1pFZDB0Sks5ZTJ1SFZULVhBQlNCTTdLOVBEVjM4d2J5WHd6WnhQVTJMXzNHVTQwWFhfQUxZcjgxMGZxMXVEUEczcGZnazQ4SG9McjIyblRrQXl3eExxcWFkelktV1VKQjdjR25MNzZiQVBCVWVxbVNQVUFQRTYtbWtUUnoyRWxuVzhrMm8?oc=5
+
+- [AI] SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots - Reuters
+  Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxNamRCX21hdVF1aDJpTnFPTHdtWW0tZjR5SUxpeS1kZ3J1MWFtQVhYcnJZMVhaVGZsajY4SG1yZGJpc2hJbHNEU3lid0xKWm05VlFRQlpPOVlqLVVCNHR5dFZxdS05d1RqTlpIQS1Gc0RXMnExU3dYQm5Ob3JvQlprbmVDM0Z1WkNwdG9pNS05S255cDk2NmlsY0hCanctVXRlSHpoVVkyQko4NlphWE5RbTl3MG9tRy1aODV6SVF2N1ZlTnF4MFBGaE1xUm8?oc=5
+
+- [AI] Canva’s new Cora AI agent can create, edit, and manage entire design projects for you - Yahoo Tech
+  Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxQSEdGekRJZlF3MVZFZEJuLVNCRFZXSUVYajRRbWRRd1VaZm5BRkVHdm5NNlMxVUphcURWYk55X3ZoUEtIZHdlWExaZGxaUjBvbDU2dHhJcGJwTU03RzlPdDVxSU9meUliaFRlczZ5WGVlVXVfNlJaQUJvalZOSnVEdFE1NzRwMGJPRmc?oc=5
+
+- [AI] NYDFS Seeks Information On Consumer Facing AI Agents - JD Supra
+  Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxQUDJDMDZaeEVoRDIyc21XVGRsdG5SeEVuamFFQ0RMR2htTWlMMG15T2c4Q2xyM0MxaTdzQV8wMDQyZ0ZnSzBJVUxzSl9ONnZvRGkxTjdiMERyeURCS2hiMU56YTg0dnl2Nk9JTjRLWlZpekVpZk9pRURkaDBpc2RBQWhRTFI?oc=5
+
 
 AI
-- StudioX AI Adds MCP Apps: AI Agent Tools Now Bring Their Own Screens - Democrat and Chronicle
-  Summary: Democrat and Chronicle
-  Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxNcmNCaTVxZVNkWlRmOVZ6Y3Q1LUFJWVY1TGJrNEc1d3VpdGxycy10ejRFem9oOWpVM2VYRDkzYmVLcEF3R3JCUEVlR3lVSjNXcHBUU2pNQ0VHVldXV3BIeXJUN0NmQ2IwTlp5T18ybU1CaEcyOUF3Wi1rZXZlUlNZbThLaUZYYVotQkg0QUhZV0swb2ozVndpM0duVEJYcWhIbmdHMjc1d2lreWROd1lad2FqMVFBU3BsMjhlVW50bFpfRFlmWmZpeW16WlQ?oc=5
+- This week’s earnings: AI infrastructure wins while consumer and software guidance disappoints - Investing.com
+  Summary: Investing.com
+  Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYzEzcXdFUmh1Mzl3blFYQ05YX1RTYTlxemdNcFJtV210ZHprcTJxTmxwVER4Q3lONHJ1VUtvVHo5b1lkZHNJQTBkVXhHUDN6ZTNkM0tab3JaOVVhTTB3QWlhOHBucWo3T2ZmSHJkSVpTOUpUaWFTZUwxMzRqWVo2TFJLWElFMnVQOTlGZ0NqNmxlZDdYZVRlZmZQeUpnOHluUTA3bUhWMTFoQ2I2LUlYWlB3TGZHVmItdlZhSWVuVUxVMHRvQnYtTmdkclFieXVYVW9SMFBwQkN0TFRGTWlVSkt5TDNoNUdO?oc=5
 
-- Salesforce pushes worker upskilling as agentic AI adoption grows - InsiderPH
-  Summary: InsiderPH
-  Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxQN2gtZDBuRVdONE1CbGEySFVaUG9oMW84SlJMZWxRLU9ob053VEpoYmU3NmFsWEtSVnAxVjdEaEpwaEUzd1FqbGQ3WVRqSzlsNFJhX3ZPMi1CMjdYdFlmc0JYejQ4dFZ4TWFPaEV5eklWNnVhSUVzVzBsUm5HOU1UajVMN00xUGluLU85ckp4Zw?oc=5
+- AI Data Centers, Aircraft and Consumer Loans: Where Private Credit Sees Opportunity in 2027 - Benzinga
+  Summary: Benzinga
+  Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVW5CNlN4LU9fUFlkM3FteXRaSG9XbXRWTjJfX2RGRVVNdnpxVG1aMjhfSXZDS0RfOE4tUnl5eFpEZXNxdkRVU1NvQzdmazI1UFVjcXgtN0xBV0l5S0lyOUEtQkwyc1BoMXZ2MzhlX2hueF80Smc2Yzc2c2Vvem9vLUY5MjA1d2pMSkg1T1RkVU9Qdnhxc3R4aEZlUVgxbXNDQVczMmdZZ0VlYnFzbVUwT0JkUVhlSjNES2I5dE4wTWNQU29TS1k0WFZBdGxoUHVBSGxyR2syekZCVGo1UXpFVzNNS0dRWlp2?oc=5
 
-- Google and Samsung Launch AI Smart Glasses, Consumer AI Hardware Enters New Competition - NAI500
-  Summary: NAI500
-  Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTVYtcFVtdktibmZBZFI3Y0g5TVJWTGh2RHJIMGkxbHdIbGJqSWRLN3A3aTljX3NFME1icTkwREF6UHozOS1Odzhra09MNDVvWGVRNHBjTzdGZGZKNkJZanpfaWpVbnIzajFoNmRkdG40YXVrVzl0MldDTi1fYXUwRk03LVY5SDBaZElzNWU4bTFadnFhR2RsZTJYX2tVeFRJRDJNMlVXdjJuOEtBWlFuMWE1ODR0dEZpejJB?oc=5
+- Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation - NBC News
+  Summary: NBC News
+  Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxONnB4MldYSzUteDdOdzZfQVBaUVNCSkZyUlJpVmkzb25mbUhWOEdKNW1NUnU5RDcxSXUtV2hXRjZ4STdRcFdOTzRhWlJvalI0SkZFd3lkc2gtekMzSDhBYURoX0dkVWxGN3R4OF9CeDZuRnBrUlQxTTBmZ3BqcG16VjI5Wk1tUTUxNzEwNVNNbTJZQTdGMXJraF8zei1uYWc3VTVVOHZNQWsxTnhVSzZscDI1cHpvLWRiUXd0N2hpbThDSjd6cVE?oc=5
 
 
 Markets
-- Trump blames Fed’s ‘INSANE’ rates policy for stock market slide - The Hill
-  Summary: The Hill
-  Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg?oc=5
+- Stocks tumble as investors fret over stubborn inflation and rising interest rates - CBS News
+  Summary: CBS News
+  Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkdySjZGMTc5eG0wdWRodEZKa3h3ek4xMFlldzlvWDFNYm5ILWUxZHdTT1ptSGJTVnFhQ2REeWR5Sl85VnJOYTZiVGFNSkloTHZYZWMtYnZ2S3BZblZrWHJiSHo5eUxLRWdsUDBfZWRRNVFodzJxZDBaYXNReGt5OXN2TTA?oc=5
 
-- Fed Attempts to Slow Inflation Without Upsetting the Job Market - WSJ
-  Summary: WSJ
-  Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxNTElJSURoalRTS0prY183NE5DNEZOQXFYMzRMUlItRGJEY2o0MzdTX1hoV2psVkd0aXRheWhQTGxuc04xbERBLWxvajA5U0w2TDJPOHNrRlktbkRodVdTUWl6RXB0MlpHYkZrVnlfMTRrT0hYTlMzRDczdm9EWGNpbGs3WUc3Nzh5TTBtTHFNVWh4ZjZjV20zNk91QUdDSnlzeHJ6Y3VxNnRWTnhiZGhV?oc=5
+- When markets lead the Fed … and when they don’t - Chase Bank
+  Summary: Chase Bank
+  Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3BXZHNMYTlQZ2RoOWxhYXRxTlN4Uk1zWVdlS2ZQQXhZUml0d1dVbDdpaGFKdEdJT1pTUkRmVW04aGFzb2t3WXMwZEZ1WlJNOTNnbVNTZTFMSGMtWWtDRTJSXzNwVTJfTXlUemZlUFJ1dWhDSVVweWVlbkdCb1FpS29xbG9OZHc0RlJoZ0Q4ZGk2N1IyNEt6bU9iMmk1eXVpMnlaWjl3?oc=5
 
-- Affirm wins FDIC approval to establish its own bank as Fed raises interest rates - CNBC
-  Summary: CNBC
-  Link: https://news.google.com/rss/articles/CBMib0FVX3lxTE5yN2w1NkUyWEo4TVV4TlNlMXBaRUFoaHhHdGU2a1d3a3FzN1BKM2ZDczVrdVZOMC1BV0lxZWNubThjaTJ2MURUUFltQzdDeEhXcEIycGU1Mll2OHYzZFhZWTNGdWt3NUxSTEJ1ejY5c9IBdEFVX3lxTE1tUWpoOFVMMkJMcHlOMkoxOXJEek1sV1g4RmhmNG1abVhieW9za2pIU3djLXJGQVBDMERMM2lEaVFCVmZidzNBYUhKd1BNTU5HLVFaU2ZXbUU5dERyOFlnOVhyNndkWG92c1IyX0dvQk1sNFAw?oc=5
+- S&P 500: Analysts Pick Their Top 10 Stocks For 2027 — And They're All Tech - Investor's Business Daily
+  Summary: Investor's Business Daily
+  Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxQTFJ3VXdXbTJJR3l4TGFHT3h1NEpSZkJLdjBiNnlUbVVMaExCTGZEUmFKWkF2aWtSZG54Q0Q5V1JzUXZFLU9MOEZaWGFMdVItZW9OUThuLU5selN4cXFZeWJlWWVSblBCemhQTTBEelRtbEFCbnBNSmFEdVpTMDdDdXN6QVhRYUN0QUZCNjJXN2JzZ08tRUNweTFQenQ5cDVKQ3F6bTlDRzBldzltalFYUllZeHFkbk1mSWc?oc=5
 
 
 Travel / Boop Relevance
-- Booking Holdings' travel startup Vayo starts booking trips with AI agents, even on rival Expedia - GeekWire
-  Summary: GeekWire
-  Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNejNTdG1EWGVTMVNFMkI3SjJIX3NXOF8tbVd4eWk5ZXF2dnd2MWJZRVBMWGdZdW9TUEk3T1lsT1pFZDB0Sks5ZTJ1SFZULVhBQlNCTTdLOVBEVjM4d2J5WHd6WnhQVTJMXzNHVTQwWFhfQUxZcjgxMGZxMXVEUEczcGZnazQ4SG9McjIyblRrQXl3eExxcWFkelktV1VKQjdjR25MNzZiQVBCVWVxbVNQVUFQRTYtbWtUUnoyRWxuVzhrMm8?oc=5
+- FITUR 2027 reinforces its commitment to tourism innovation with a record-breaking edition of Travel Technology - Travel2Latam
+  Summary: Travel2Latam
+  Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUkVQeXVuUk1LQzNKcXhCeDlLRlp4c21KYklqQnhDSDJ6ZGFYdWF0X2V0NWZmWjQ5bWRQUnpfVWVTLUN4Q1VxUTR1QXBCbGNzd1BJQTZ0RDJMd20yaVZrYXVJVi1lenAtZk1SY3JUaU51WG02dU42ek1KUVJkZjFkZjR6N0VGT0Y0SnpxamQtVkJzaFBNaTYydGU0TG1NNDl6OEhscVdnZGdka2J4MWk1YXdSOUZRdF80Rmx0Y0l6LXZCU3BYQ3pNUnJ1enpINHhlcDRTWVljdHJndHVPMTRIOGJZakx1ZFAxcTRj?oc=5
 
-- Before You Let AI Plan Your Trip, Run Through This Travel Checklist - Trend Hunter
-  Summary: Trend Hunter
-  Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxPa1VSVy04RzRrUVRYMEZsZnVpcXU2cW5WcEFzdUIwWWV2cGNsNU4zemFpeDg0OXBRN0Z2OVZ6dGFkSXM5OUhWbkpBQkRHcS1pbU5xQWhXRkRFd2phcGZTb1Q2aW9ldUg3OThnbmxia3E0TFdiX2Y5LWw3aWZscWFodUZ3bHFlZS1hQk9SQy1YTUZLZl90VFJ5Z0tBQlNOcEJGcFA5MmlDV2tKcDktX08yWWRlWUFWQXpEVmNHLTdkMlhHWEZS?oc=5
+- Travel Compositor launches integrated CRM for travel sellers - Travel Weekly Asia
+  Summary: Travel Weekly Asia
+  Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVFF0YXZmSThxRjZpS25ycFpkMHpwV0FESGZ4WWhZRUNyQzFwMW9GTjFuTEFKVmxWbTdPWVFyTVVRdV9GZExqVmJKTFIwTHNORW1uT2JGRnF4Wjg3V1M3THFsbFc3TWJtQ0pwSWFoeFFnMl85Q2QyaDdHUVNfWDkzcE5JdUluSW1YQzBUQ1hHOFMxMmVqYlpZenFVSlg3ODIyTTVCYk95R0d0NWo2ZHVaVVJyd3VKcllFMEx1UUdiT1dlZw?oc=5
 
-- Travel Tech, AHLA, and NCL Urge Congress to Include the Hotel Fees Transparency Act in a Year-End Legislative Package - Hotel News Resource
-  Summary: Hotel News Resource
-  Link: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mRkFKbjU2eU94ZDdlWTU1ZFJyVmJIVlplaDdvR3dwdWRBVC16WloySUtRWTRXXzBBdjdRNTM5MEdPRDBJQ2dOTTZvNFhKZXdCZlY1T2ZlVVdvNVIwc1RWWWZ3?oc=5
+- OTAs control hotel sales as travel nears $1.85T - Asian Hospitality
+  Summary: Asian Hospitality
+  Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE9vUkp6YklRYW1vUEpsMTlXbmRWamEtbDlsNXVsaGhId3BNTGxmT1EtcFV0SXFGT2dlTkY3RDNyZmFkVGhQZDBHang2b0RlX25WZzdBaFJJVWFYX1l0ZWt3T2xNbzE2M2wzSlJEVkprVXQ5Z3FuVXNV?oc=5
 
 
 Bottom Line
