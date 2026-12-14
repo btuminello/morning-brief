@@ -1,78 +1,81 @@
-Morning Brief — December 12, 2026
+Morning Brief — December 13, 2026
+
+Seattle Sports Today
+- Seattle Seahawks vs New York Giants — Final
 
 Chestnut Hill Weather
-- 32° to 47° today. Right now it's 34° and feels like 27°.
-- Around 8 AM: 34° | 2 PM: 47° | 8 PM: 36°.
-- Wear: light jacket.
+- 25° to 51° today. Right now it's 43° and feels like 37°.
+- Around 8 AM: 28° | 2 PM: 51° | 8 PM: 43°.
+- Wear: light jacket, layers.
 
 Breaking News
-- [Markets] Stock Market News, Dec. 10, 2026: Stocks Slide After CPI Data Cements Fed-Hike Expectations - WSJ
-  Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5
-
 - [AI] Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy - Nasdaq
   Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxOOUVZTEFqWWRUQUFQQkZObTNwbE83aVJqZ2J1WDNQVU9IaVBsUEJaNnZUN2xnajZQc3FaWlBMQ1l5T2dPSVFPU0Jvak5DT2ZfUUN1aXZfVm9jUzR3TEg5OXZRSVpVRzdsNGVKMlIydVEzY19xY3AtXzdvQ0VNS2hKdWgwLTBvS0pGUWpySmc5aHUxdFdWMDhLNg?oc=5
 
-- [Markets] Federal Reserve raises interest rates by quarter point to combat inflation - The Hill
-  Link: https://news.google.com/rss/articles/CBMib0FVX3lxTE5OLVU1U042VDh3NjYycUUxY1ZyUXdJZkExcFJiZS1wMjhROTg2Q0xkUlRoZWlaa0NFb3FqeVdvbi1DTHhvaUdQc3JYZlVTam5ab3FlRkVReGQwYzJ6OVRsN3RjNUxpOEE0RVIyX2JLQdIBdEFVX3lxTE9qYURzZ0V3T2ZmRVhzbnlJQ1hVQzFJSXYyQ3YxMDNBS3ZrQ2NXN3pqdUVKRHpWa1hfRHZabG9ZQnhDanppZmNPTHpVbVRPbjlQXzlKTExPVDBxNGlZb0RDbDRGV29RV0d0VmhjLXlEbjdSTE5T?oc=5
+- [Markets] Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test - Yahoo Finance
+  Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmlaLS01YThYTTNTWEhPWTEwcDJVRlp4YzE2VmdiaktfOHgtQ1dEY1RVTTUtNE5mVjFvUXlKanREbzNSZUZEMGtxOTVCVVlBOHdJOWZxZUdKUERHcHZQUkVDdWtjOFNSYWFweFZSWjJLTXhPa2JNTERER3RGaWY3Wk5xMlNWcFkwOTExNC1EeVdxbE1CN0Z2UTJYSUlsT2Fu?oc=5
+
+- [Markets] Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening. - MarketWatch
+  Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQjdtRGt0aDVPSFRlZWZSY0tiMGw1STA4dnVManh6S0oxU0FfUDU4eVFGZlA2eFFSaWN3bHhFbFJhR0ItQXVZSEJhR29ubURQTWFJRjhSMkJOREMxbUx2M2lpWkFpZVBEV1N4b3MxRDdZZDRGajJka3VQRkxNcHh3UHlXcFMzd3Bla284RnpXajhzeDdaSGsyN3dBbHA4ajJWV2ZtejcyZlBKV0F0Sld6dEhaYnBHZURpeWRjRlE0Qi1mRzVHdTRTVGdaTDlrMW9tTEx1NTB1dTM?oc=5
 
 
 Must Read Today
-- [AI] Sandisk Sees Strong AI Data Center Demand as Consumer Market Softens - Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxOejNGWnJpZzN5SVpBZlV5TTc5c0xyTHFqaXZOejVPMjVTUUN5X0hoOFpnVXNHRm5DZXZnMThVQmVialNpMkxBbTNwSC1BYkJYX2ZVdEstamNadGp3WFlZTk5LMGkzSVlleGVTU3h0N1QxcmZEcE1KYjQ3QlZOb1NCX1dSRExjekZYQ0NhM2ZZYWFUN3NRYkE?oc=5
-
 - [Travel / Boop Relevance] Booking Holdings' travel startup Vayo starts booking trips with AI agents, even on rival Expedia - GeekWire
   Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNejNTdG1EWGVTMVNFMkI3SjJIX3NXOF8tbVd4eWk5ZXF2dnd2MWJZRVBMWGdZdW9TUEk3T1lsT1pFZDB0Sks5ZTJ1SFZULVhBQlNCTTdLOVBEVjM4d2J5WHd6WnhQVTJMXzNHVTQwWFhfQUxZcjgxMGZxMXVEUEczcGZnazQ4SG9McjIyblRrQXl3eExxcWFkelktV1VKQjdjR25MNzZiQVBCVWVxbVNQVUFQRTYtbWtUUnoyRWxuVzhrMm8?oc=5
 
-- [AI] SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots - Reuters
-  Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxNamRCX21hdVF1aDJpTnFPTHdtWW0tZjR5SUxpeS1kZ3J1MWFtQVhYcnJZMVhaVGZsajY4SG1yZGJpc2hJbHNEU3lid0xKWm05VlFRQlpPOVlqLVVCNHR5dFZxdS05d1RqTlpIQS1Gc0RXMnExU3dYQm5Ob3JvQlprbmVDM0Z1WkNwdG9pNS05S255cDk2NmlsY0hCanctVXRlSHpoVVkyQko4NlphWE5RbTl3MG9tRy1aODV6SVF2N1ZlTnF4MFBGaE1xUm8?oc=5
+- [AI] Sandisk Sees Strong AI Data Center Demand as Consumer Market Softens - Yahoo Finance
+  Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxOejNGWnJpZzN5SVpBZlV5TTc5c0xyTHFqaXZOejVPMjVTUUN5X0hoOFpnVXNHRm5DZXZnMThVQmVialNpMkxBbTNwSC1BYkJYX2ZVdEstamNadGp3WFlZTk5LMGkzSVlleGVTU3h0N1QxcmZEcE1KYjQ3QlZOb1NCX1dSRExjekZYQ0NhM2ZZYWFUN3NRYkE?oc=5
 
-- [Markets] As NVIDIA & Fed Rattle Markets, Buy These 3 Earnings Growth Stocks Now - Zacks Investment Research
-  Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxPUHQ1SkhJTnAybzhycmRuc0NTQ04zd24zbHR6cThkanZXbk5scWNGT1NNWXlvSVhBTkFrTVMtQ1c0YTNmdDBKZzQteDdBb0dCcHBZNTdTUHptNTBwcDNNMjMzek5aekZ0Z182aU1hb000OS0yM3dMNVJiQ1E3LXJzVlZMcHRHOWx5WVo0QnFWaks0MTROU1ozTFNrUGV2dkJjbzJzS2VWVjhUc2NZ?oc=5
+- [AI] What is neuralese? Why Microsoft is worried about how AI agents communicate - CNBC
+  Link: https://news.google.com/rss/articles/CBMif0FVX3lxTFBxME5jWUVFR2lKSURvSGZLNllmTnh6YmxTbUdpR3ZHeko2N0gtbWZYVzBWcHZwUlNkdkFBajRkeVJqODhLd09nTlBLUWZyQW5YblBjRmpab3NqWjVVS2tpWk1xaHV4cFZZUUtfTHIzcUlnSTE5c2NDeUZtX29keTDSAYQBQVVfeXFMUHkzd0FOemcwczRQRDljd2JQOTNXSW9iRVFCR09TMWw0TFdvb2hoTUg2cVhzWm5VblV1cmgyd3pQdndQOHNqeFlZb1dITEU3M1FvWExlQ185WTRsQ1pBcUZ1OGRkNFNFbVE2bXlMZFQ3ay1OMXVNVGx6elZZWVpkYllMNDFB?oc=5
 
-- [Markets] Fed policymakers express concerns about inflation path - Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxPUU4wTjYzcWgzYXAxQ3JoaDhMMlVpQm5sOWtfbS04SUlLOXZRM3BlYUJmMlFYcUxYeVdJR0Q5dzRCdElaemhIUmlHVFc4Y2VuNnVRaWNyalJjX3VZMkgtbV9qeHAyYnBFcWlzNTJ0b2JTZ1ZyOTktYlpVLWhsdVY2ejV1clpOUjQxeE8zemthc2RPVFJENW91TGplWHFzNGtWXzBkbk1DSktubTRL?oc=5
+- [AI] AI agents beginning to communicate with each other in language humans don’t understand, Microsoft exec warns - WKRN News 2
+  Link: https://news.google.com/rss/articles/CBMi5wFBVV95cUxPazM2bUxNZngwV1FNQTVQY180VHEzUXA4NDgtcWVncV9xRzM3dk83NGNvZ3VreHRzb2xqT012Y1VoRjVfMzhfMHdxT3N5TFppQXFla3RScmZ2Rm9RNmZHWXRhbkVxcGhhS3RtZ01KeGNLZmRlMGp0UGlqbWFOU0gxTXVRWndnYUFpVUhrNFY3QWRObWVqZTh2WmpuMzJsTERfeWFhWl9DXzJ5LVpjUi04VG1UR0I0ak5hbGU4SnE2T3d4S2xsSUJ1VXpBYTlER1ZzUm1QUExVRUlKV3B5amNtTnBTbUVxdlE?oc=5
+
+- [AI] AI agents beginning to communicate with each other in language humans don’t understand: Microsoft exec - WKRN News 2
+  Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSzlQUjRNRDZVSDBXQmd4RUp6eTE5ZHVFX21rQXo5ZjgtenpoV1RSUG04N0REUHFPRGMyWUdHb2ttNWNScG1obFRXYWQ1R3lZcmUtX3hCaDhrWUh3TWtIREZjUmVFcHhkeERPaUEyUG1iS2JkX2x5S05tbjBoQ1pfc1pjeGpVUTlGd2dCbVUtRXNRVFBFZW9oVXQ2UDl2ZGgzZUk3WXJncmhIZGNpWjJaZ0MtZUkwMkE1enVYdmtBajRIU1RoVkNOZmYxd2NDQnBVd0E?oc=5
 
 
 AI
-- NYDFS Seeks Information On Consumer Facing AI Agents - JD Supra
-  Summary: JD Supra
-  Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxQUDJDMDZaeEVoRDIyc21XVGRsdG5SeEVuamFFQ0RMR2htTWlMMG15T2c4Q2xyM0MxaTdzQV8wMDQyZ0ZnSzBJVUxzSl9ONnZvRGkxTjdiMERyeURCS2hiMU56YTg0dnl2Nk9JTjRLWlZpekVpZk9pRURkaDBpc2RBQWhRTFI?oc=5
+- How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models - MarkTechPost
+  Summary: MarkTechPost
+  Link: https://news.google.com/rss/articles/CBMibkFVX3lxTE5BVGhLczQ2RkNpMHVZTENpUmxNRG9NeGpQRmlhSHdHSFFqYkRWS0d6dG5LV0lyZWZZZGJlbnBXclh0V1lVejdBOW45WkxSRU5scUFjRlZUNy16RXRMMGc1TmpaSjBZTzktSTFYODdR0gFuQVVfeXFMTkFUaEtzNDZGQ2kwdVlMQ2lSbE1Eb014alBGaWFId0dIUWpiRFZLR3p0bktXSXJlZllkYmVucFdyWHRXWVV6N0E5bjlaTFJFTmxxQWNGVlQ3LXpFdEwwZzVOalpKMFlPOS1JMVg4N1E?oc=5
 
-- An engineer let an AI agent run his Hinge profile for 48 hours. It got him 49 matches, but 2 women called it out. - Business Insider
-  Summary: Business Insider
-  Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxOUlM5cElDQ2x0NXg5VnowS3dFbW4tc0tHd1Yxb0tuaW9sMk42dG1ibWdaN3czWS1aZk0ybTQ0VHZ2Z3V3UUNHX3RpZjVobC1pazhoZmE0YlBHVld6dW1RRE1PcDdOU2hmelphU3ZLN0tFU0FLVzNNU2lRMVpObWhZTEZ1M1FQanl6SDdVUkwta2UtWjFVRXFnT0VaMzY?oc=5
+- The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China - WSJ
+  Summary: WSJ
+  Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFV4WFBEM2lnZ2F1MDVQYklRN1hTeDJWa2Q3cXVrN0ZjN3MzeHJkMzh6WHJmSEl3R0xac2VKQ2tDeUx5eG5XWFktb1BuRjdONVpsb09VZG9FZGF3QzJzcmZ3Sll3b2dkX3ZUNWFENmI3T3IyMTdzWmxHcmNIX01jTzJMQ0hwSHpsRHNLQmp3NUthMDJfYkJPRFo4MXdjdkIyZmxUSkZYWQ?oc=5
 
-- Nscale’s Anthropic data center stall exposes the weakest link in Nvidia’s AI financing empire - Fortune
-  Summary: Fortune
-  Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxNYzMtb1ppV1BEUE9CZm5QOENjR2VOUW5zcjBFUGhVbEFLU2tWNFhJM2dPX2g1MElna18zRzhkcHd0MG80Y0ZzcDFBdzU5QWhaMWwwVFpZTjg2a0pkNk9PVFMtTE1rMllYamZZcllfRnNPMW8yVDFsaFlRSHhobEtvUGlEeXlqSWliYW9Pdk5ESXhUbmc?oc=5
+- AI agents are inventing their own languages. Should humans worry? - NPR
+  Summary: NPR
+  Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVJnSDUwZW9OV0FhektXMlVVNU5iWFRKc3NGdFZQUl84TF9qZEIwWTZSb3RFT1BkWUJ3Mk9mdVFCbVNWNjMyQWYyYlpQalJMMGZrOW1RaDdCMGpoeGVEdUJFeDhBYU1MMl92a3NsdG16WHl3RXNxbHNiWC1pRDJLS0VPbjg3c0FHUXhMYnUzWi05c0FldEtRTDZMMW1LcV9DbkFFOEF5M0hLVlVC?oc=5
 
 
 Markets
-- Stocks tumble as investors fret over inflation and interest rates - Yahoo Finance
-  Summary: Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxNdEdYMkRmSGU5bVQ2Z0tfRklUX1pHSWVjNXExZkc3OU1UdV9fZTVvWEJlSldaUE9kckFNSDNmZzZTQzV5UUJ3VDZNbTRXRVZTNzQyMWdwT0xzRERySk1XX3JwZWNKeXZBWUZEZWhpLURjQ2ZfMWI3aVNRdUdaeWRqcm9NYTJwbFVQelpLZ1ZaR2lXTm5BQlJ2Si1oektkWkU?oc=5
+- Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap - Bloomberg.com
+  Summary: Bloomberg.com
+  Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5
 
-- AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling - CNBC
-  Summary: CNBC
-  Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMkNkckZhUWsxZUZhaVhWd0RqNG1kQlZFRW9ZTzFvT2R1U2JLRXpFNG8xWktUaUVGMzVQR2xZa1JaV0pNU2xlcXBMR1luQzJhOFZ2T2MyWHZXS0xHaDVvcjJnRk9odDFNdzd5aTlYbmViU0IzLWxNMnNPUlJnOEloY1JVN1NTeWhSaFYxTHlOSkJKdmdjNmVkOEhId1pPaXdZTXhjREg2cVhCa2xKZlhONWRaRWUtNncxQ0RtTEY1X2JGbFNwX1RqUkUyOHpSd2JHWWc?oc=5
+- A 58-Year-Old Will Buy Dividend Growth Stocks Now for Income at 67. Here’s What $300,000 Could Pay a Month by Then If the Raises Keep Coming - The Globe and Mail
+  Summary: The Globe and Mail
+  Link: https://news.google.com/rss/articles/CBMiwgJBVV95cUxNSTc1WFVkTkQ0VHFGVE1PRXpHTXBsTEM2Z3RMN1VSNjR2UF8wVnZxcUt2NDdtR2p0LVRIbW9mSWJhQ1RkejItZ19uNU96b09XcWZZdFFVeGJURWhUVzVaRktEQWVoNlNZNXd3TzFYZUtBbVV6ZkRQQ1B3Wmh1UXhfYUxjbWNiTjhlTkl0X01zaV85ZHIwNXJTamVTejlwNldJcnV5Rmpia2NfNFhxRXJDV2c4dUdWMDlOcnBtbGU1NWJzc29FOGp1NGhIejdmcVFtVHU2akFNeG1BcTlVZ2JUYXFWTjEySThyMWVfcGFDWU5zQllYVTBNMVFZWUtlZlhlUzBkWFk5RFFlUTdOT0RpS1Itb0tfSVlHLXZyb182bE0xRGtvTUczV2x2bDJzYmdjcUVHM0NLLS00Nl9mci1saGhR?oc=5
 
-- Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune
-  Summary: Fortune
-  Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnVLT1dOS0poZ19Ub1lIaFl5Rkd4ei1ZT3VsNGdoaGVfTzFzN0lwYW9aQXVJMFhrR2Q1eVBxb01od0hjZmdvTDFFTTRwX2JNWm11RzdUUW43SjFjeVRqdHNzdUxFNVcwR0xHdUNfSXJqTEZUdGtNbm13MmREdTc1NDJOOVZaTFZUcjR4TjVqclFGSktMS1JCRWpRMWFwR1d0QWhXVWhBaHg5YTNseW5N?oc=5
+- Markets News, Dec. 10, 2026: Dow Drops 1,600 Points, S&P 500 and Nasdaq Plunge as AI Sell-Off Resumes; Inflation Data Reinforces Rate-Hike Fears - Investopedia
+  Summary: Investopedia
+  Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNVUZZSk1yaHRKMW5XT2lIdlZSTjBOSFN5eENWOVpCeml0enpfZi1xczUzaWswc0VLbEFoS25aSk4yVmZvLWlMZk42TXktT1FKY1k3TE9IRndPbzN4bHY5SVBadFgweXNGRE9YOTdDbUhydW15QlhtVUlkUmF3Szc0VGZ3YTQzaklkM1NnNUJPVGF6TkhvOVozckR3?oc=5
 
 
 Travel / Boop Relevance
-- Lufthansa Group introduces AI-powered flight search to create a more intuitive digital booking experience - Future Travel Experience
-  Summary: Future Travel Experience
-  Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNlJqbjJPRmlXaEdaTDJ0YUFyeWNWa29rRFBoQ3lDZ2lfWV84dzdVdlJUTW54V0s1WUhQa3JzaXk3MTFCTXNKUzNnb3RXdEFyS1QwM3lqOWRaUFhxVXBqbUM5YmFqSFc4WURmLXRMZEtmSmtHRmR1UV9URHRyRVlWMk90b000YkhwcFZQekdFclg0SWdLU1FSb1NTMFVPb3E0U2dMTzVXQ2p1VVY3dEUxOUk3d3E5UmhwblJxWkJOQ0lvaHlfSlZfSnh5cEFYYkxLTENlWm45Z1VJWm1vNnNqQllYMmRSaWJU?oc=5
+- Hub71 Travel Startup Programme: Up to AED 500,000 in 2027 - Digital Boom
+  Summary: Digital Boom
+  Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE9jaGN1aC1OQzdSMms3X2pPemhidy0yTlhFQnZMenBSZmZISHV6cjh1VTl5LVRpWTBCcGVickVsTHFkRUxSSURpSXI5WTUwdEhPU0VSLVYzdWVPdnQxaTQzWlZLVHdvWUpIZ3N6amVQZ0kyT295RURqQU5B?oc=5
+
+- Lufthansa Group introduces AI-powered flight search for easier travel planning and direct airline ticket booking - KarloBag.eu
+  Summary: KarloBag.eu
+  Link: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckxoSWZRbEFtV0FHbGo0RnBaWV9kTko3MUsyQndvWU9JZTBtbkpkY3JPWk5ZdHFxVFNxVWFNdW1NRFFjV2RRaC0xd19jVGtJOWZ0VVR0VkprZ3VGVTNqbnhOZWhwQ3Y3LVNXUlo0U21ZMW5rYW1pZWdYaVZ4TndiRTFMWFF3ZXpmSXRwRW8zV2hERFJCazltbTZkYXpVNWpFa0VXbmdTVzAzUnZYLWNXcnBTMTJ4WXoy?oc=5
 
 - Tourism in the digital age: How social and economic factors shape hotel booking decisions - Nature
   Summary: Nature
   Link: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HcG9Qd1h0Z3VjOFBCSzFpLXc3Z0NQanpqai12OFUxbHNKV3JPZ2U1VGtfMDNFYjZTOFBQRDRNM3pQQUtnVTE2Tm5ZQzNBcUoyZWlGaTVXMEVnNmZlU0k4?oc=5
-
-- American Airlines Rolls Out New Digital Tools For Seamless Booking and Travel - Travel Pulse
-  Summary: Travel Pulse
-  Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2swblg3UVdhbjVpSDRiNXRlQkY2Y05BMHROUEpQdGwyQnVwcm5xamNBSGo2T3p0WDRvTUoxb1liNjZjZVl1aDNTM1BlNFNjRkh6a3R0YzJUZHZWMlBwblZMZ1M1MHlyRDFoZWt5WTJpbHRjWmp4U1EwSWxJcV9zVUUwaHVtclNlUk5RQVh6aTRHYmtna3NkQ1NlSzBQVnY2M3N1WlpxaEl1VXhYb3prbmpiU1ppRWh2WTBxVGg3MlRzNlo4RE5r?oc=5
 
 
 Bottom Line
