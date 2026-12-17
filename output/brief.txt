@@ -1,78 +1,78 @@
-Morning Brief — December 16, 2026
+Morning Brief — December 17, 2026
 
 Chestnut Hill Weather
-- 32° to 60° today. Right now it's 43° and feels like 33°.
-- Around 8 AM: 52° | 2 PM: 48° | 8 PM: 34°.
-- Wear: light layer, umbrella, wind-resistant outer layer.
+- 31° to 39° today. Right now it's 37° and feels like 29°.
+- Around 8 AM: 31° | 2 PM: 39° | 8 PM: 32°.
+- Wear: coat.
 
 Breaking News
-- [AI] Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - Reuters
-  Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5
+- [Markets] ECB raises interest rates for third time in 2026 amid Iran war energy inflation - DW.com
+  Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxQMV9NV29YTjBBcXJZVHNpeVYtLUtsSVBfOEc0alp6TkYyWGZNNGk3QmJVZUg2Wk1DMmZwbFBkUktDZzhsdGtXbTdydmh6dEtHdHRoZWhoVGlNdnYxTXktZWF6YlRkcnZLeWJSdHVCLTR6aF9iTmhKWkw5Y1c5UGFUUTl2WS1mcmMzMlhRUGFJQTRGYmx3ZVljSjdBZ9IBmwFBVV95cUxQbEdJREhYa1FxTzZRYzFwZnFZZlRhSE9aMHlIQ0VkRUVJRTQxeWo0cWpHblgyTDdKdno1VVpzVEttUTB4V19VYXFnTExvOVVlTE1ITXJxTnNjY0dET21RMV9RdkQwcm1IeDc3OVBYTW5KN3ljdDM2dUtlTDgyRGVwd0loNUFzQmxrYU5tNUdKbnEzY1YtblE2UkFTbw?oc=5
 
-- [Travel / Boop Relevance] Belgium launches revamped Travellers Online platform for holidaymakers - Travel Tomorrow
-  Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxNSWMxMnNlcHktS2o5bzRSOVBaV3VqVjNVSEE2M20ydWdFVWFXaTc2YVZqRm5zVHljMGdoTlcyeEhMbEwyZlJsWG9wdE5hZUFnUldLXzJ4SHRyOTlBODE0ZURpVE5oNU5aOUQ0QXF6bEpoNy1KcFc1R1BQbUFMVHBlRUt2UWdlWmhXdG5UX3hkWGtmWm9YV3hiOU02dFh3cVk?oc=5
+- [AI] Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat - CNBC
+  Link: https://news.google.com/rss/articles/CBMib0FVX3lxTE1ycl83TGhzQlRUQU80bi1INVFiLVYwM2VncmE2RV9CY2twckgtc1h6QXlobUk2cFlMeGhiMTFHWEFjbmxfeFhOQjBoMUVSS2JmQ0lrMnZ5b1BIVlc3VEhjYXZoZ0FOcjdBZFo2dUxSNNIBdEFVX3lxTE5FVHZzWWZJQVFGQ0duTklXMDBCVDk3MDlGTjkxUGw3NUxQYURxMWNWb0VicXpaMjFZa0hMdjdBaE1XUTI4c09EQ0FabGtua2dBd2ZHU2xvaGx6ZmlCenNxSkwtSVh5RUc1UDhuRExhVGhGVFM5?oc=5
 
-- [AI] AI agents can now dig up everything from your home address to your secret affair, researchers say - CBC
-  Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxQSi14YUFiUGhPTE1kVjdMWnVYM1ZPUlE4TFVlXzdaTzRydUh2T2JsSHZDYzdTYWNYcTVsdUthNTZTUUQ3UzJwdzVDLWRqMmRHTjg2dF8zcTBpS1hBdW4zS2JkMHN5SjRpTk1SemstWUVRdDl6amVzR2YwVUwzOUw4TzFxSUF3N2M?oc=5
+- [Markets] Stock Market Today: Dow, Nasdaq Jump on Tech Optimism — Live Updates - WSJ
+  Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ18wbzVZYkFvZGltTjN0eTRoMTlrclFwNVpIbUQ3SU5CcGkyeFM5MjA4ajgwYzRTX0J1YmVxNGM2RGd4ajllaVVyT2pSbmNLNnUxSHlMTGZtYnlVS2Vyb1hQVkRYT3Jia0xpckdGcDZObW54RVItRERBYzY0T3NCeUgxU19pNzA?oc=5
 
 
 Must Read Today
-- [AI] OpenAI Says More Websites Grant Access to ChatGPT AI Agents - Bloomberg.com
-  Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjZ2cUs2TjNicXhhYjhoMTBjTl9pRzNzRm02RVhvZm4zX2dFRExwRGhIWTM4RGk1eU5LREk4enpfTWhsOGlEYUxtM2RLUlJyNU9wYW9Lb2c1T01jNlNLRmRfM1BsQkNFMWJzcUdWQnNRc0ZmMmdmbllqWWpjM1NUcWJTZlpVTmtNNFhkUC1pSzdlelBfOVRIYjNQOEVVeG85RzhCbU1DT2hqN1FkLVpn?oc=5
+- [Markets] Stock Market Today: Dow Jumps 750 Points As Lutnick Testifies; Chips, AI Stocks Lead (Live Coverage) - Investor's Business Daily
+  Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxNODF5LXhMQzFrQ2RSR1VWMWxjbkxMcVl6eGRsUVhhNFRob1FSZUpCV0NYTkI5Z2QxNGJuUWpReWxTb2xYR2ZoeEhzaWtUNl8zUGVsYkE3VmExTUdHajRoU0E4dFRvb0FpQkZNdlNEZDBOakltMUJJb2x3clQwVTYyd1hxZ0RNX3VJWFNUQnljVjZhMFl1V090ZmFoVGhYN2puT184VFl4UEJkMkpvLVlsWE5NUnlQS2V1UFFhSHlR?oc=5
 
-- [Markets] Gains Intensify as the Rest of the Market Follows Tech Stocks' Lead - Barron's
-  Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxORUs4NUxMNEVfMlpJWkxadHc4WW5NZDFLZzFYRHN4MEJpWThYcmJ4SUFxRmNVSGZSdGZfTEVxSzNHUnRQLUFTZENLa2tneTVOejlnOG16V294SlBZemd6aEhSbGQwUXNxclJlMmhKdUt0bmcxZnAtaE1QdmxkZDJ3VU1YRlB5Rk50UDRUbVhCT2Vfa00xZ2tCaHZhblJvRllNaHMyVHRyVmRLN3V6UTc0dExGMGhlTXp4c1IzNkYxM0pxUktLR3ZFNnR3ZU9wYmtYbVZBU2g3VlF6X3pfcVhqdDBYQWVNWl83cFBOdmVRdnhmemVOaFVydEozb1YyT0RV?oc=5
+- [Markets] Stock market today: Dow, S&P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing - Yahoo Finance
+  Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeFlhRmhnUlRZY2c3dmdqNlZ6YnRhRUM5R2VKdHBYcFZNWGhqRGpjb3RyS1VKZTR1ckNNTjZzck92Y3J6SDMtV3d2WXJ2WWRMeU1qN0xMZW4zUHdsaURoR21INEttb2JpT3EyYmNVMDk3bXVMenJVRFk3SVZXQ09sSldKbzhfbzBxUks3ekNFTl9zcmxzVXB5aUlZTGdqZkFNbE9xdDN5Um9ROUtvdEItVlEyQWlHRFFLUFdBNXBPcEwzdWgyanVDMkx4ZzM0TEN4aHBBVTFiU1hOQlk2alBhWVFhZU5rZw?oc=5
 
-- [AI] Apple just gave everyone a way to block rogue AI agents. Here’s how to use it - Fast Company
-  Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjRoVzQyMk5iNHJaT3RIVVRVZFpiLW5LMHVKby1FZ1NWZG1QY1Z5aWVIV2NKdWFiTTNtcUF4UmJzVW1od3BPOEQ3TFdLbmFhMkxtZmZnVFhQR1ZIeWFGck9VX3dXZjZhNHlzN3hpU0FTMVdORm8zY3JLbW5BQklGRGtGVlhKZUEwam1rUklYakJCLTJ2bVZiSGx1MjFkVHhielN6QXJfaDdpazQzYnVubXREbjNFcjV2YVA4ZzlB?oc=5
+- [Markets] The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market - The Motley Fool
+  Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxOVlVHRjcwbWU2dUFSQUxNQjdtc0RrQVZFTUVPZV9BSm9ienVHclNFeFc2VF93Q1dtV2FLNkhzV25FS2UxbFMxWkZNWmJEbVZta1ZTMW1td09FRVE1b0tCV0ZBSV9rVDgwUTVUY2hqVEtIeU9EMzhSX0puTUlmdXZtcEhwTk5tb1RHMGpTZDhDa1habUlaMGQwN3pBdGsyR2ZBekJVaG5nSnhpLVA4VlZVeXR0ZmFCenFzY2dwNk5pYTRrYlZtZkNz?oc=5
 
-- [AI] Expanding choice, control and transparency over Generative AI across Creative Cloud - Adobe
-  Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ2t2c0tVc0djcGlNX1hTTHZ3UnZrWHhJY1lzWFoyV3BVLWc5bnVBa1p4eVk0QUdzMFYwM0xEZk40X2xUM2l2Vm04dGRYMUFDWGFOdU1pQjFEODhHeTY1bmFyR1BWaEE5a192cG1xXzNzVmx0VTh1NzBfYnAzWXJ2YzN6Uml3bG1Ya1RJVm5JRHZyVWxYd1dZVnd2blhJYUdnODA0NkhpMXBNR0tPVkFWZmV4SmtuNGFhbENvd0hicFM?oc=5
+- [Markets] Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord - Benzinga
+  Link: https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNGFsOE5RMTdvLWFVbWwxVG5LUEpCa25sMkFQMVJnT0loMG1zX3BNNzQwd3NjcTktdzBTT2VDZC1vV1ExYTctb3NDVHBEY0tKOUlOSF9FckFlOTh6SFJpT3o4NFhGTVM3eHdvNlFVeWdjRjViOEc5eEp2N3ZkVHhsZlQzOGJ5a0pRRzFGNlB3TGtOSTY1anVCQkt4dF90RnNZTVh6XzZIQVFDQTVWSlhGbDVody0wX2RkWldnWm9NYTMxRk9ra1Y5YTNiR0I0RlFYUVlFdXBSZExfZWpUQVh2OHpETFNHVVhBS2h0SkU1TkpFWkZVcU9wMVRsc2U?oc=5
 
-- [AI] Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop - PetaPixel
-  Link: https://news.google.com/rss/articles/CBMingFBVV95cUxNRjBVNTBvVk9SY3lITVZ2NENUeXVCTjlsRHotVUx0NGpGX3IyR2g0bUF0YzdpQnpxLWo4NG5FYlFKRlRkb1M4dDc4eE5FNlEteWVQVGd3eklUWmRXa1dveVJMSm91MGNsUUplR2lnUVBjU0s4TDFRWVZkX3Q2Q2hrMVU0anRMb2o2UkJVRkJWanJzNzlteUZ1M0o0V0t5dw?oc=5
+- [Markets] Nasdaq soars as traders pivot back into AI stocks in late-year rally - Financial Times
+  Link: https://news.google.com/rss/articles/CBMihAFBVV95cUxNamhNbmVfVEtkcmhBNEhZRkdSLTc1YndDOVhDSW40RTZnUlV0THQxSWdCZlQwYTlVa0VsNXNJSjk1S2w5V2MwVFg1SEdKVElYbVZhQWVNNThia19QM0VJd2YwTXE0N01lX0I3Um9UU2daOFAtZTl3aENwZEJ4Qkt2aW42M2Q?oc=5
 
 
 AI
-- Photoshop and Lightroom will let you disable generative AI - The Verge
-  Summary: The Verge
-  Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxPY29rU0k1d2QxRVA5UmxybkI5eVBsNzI5UVV5Q3gxN3VXem9kcW1ESVowWG1KcXZycHJnVmJkNXpEb3JVcHc4OWhtSUlWbmg0SzdrT0o4TEg4TDhPS0hBZlkzaXZLbF9Xd3gtNDJ5VldNRU9PaXpxQjNwN3k2OGI0SVQ1WXIzXzlhTkY2RTd3?oc=5
+- HSBC prevents AI agents from accessing customer accounts - The Guardian
+  Summary: The Guardian
+  Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWWxxd2RvLVZINjZsZ1MwUjZyeldyVzVOa25Fem1LUGxIVlpuOUF4ZzhsSlktWWtGZHpMaXhZTHRfdXVra0NGZ25SYllSUF91RVUxREN5cUJzNjY5UE12S3RSYnRURVI0ZERFSWR0WTEwSmRaUG1LdU1GQl9STWJockNBZUVmeUN4Z3FJSGFtOF9HZVphaUNkMFdZRjNGVnhqMEJjUkJUTDQ?oc=5
 
-- Adobe says some users ‘prefer to create without generative AI’ - The Next Web
-  Summary: The Next Web
-  Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmxOZ0pwbXpTcllVYjFvT3I4ZkRPSnhoQ0hITEloUFJpVmcya0ZWd2IxV2FDNS1henYwMktoTmF3MGcwczVuN19VTVdEaGpXRW96ZFNMeTRGMDR4UHZ2U0FnNnZsdnRmN09LSmF2eUZoVFBxazU4UEFKLUhZSnAyNGZHZ1VYdVVkbEtQTQ?oc=5
+- Why Cisco open-sourced Quarry, its AI agent threat-detection language - ZDNET
+  Summary: ZDNET
+  Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxQckNtcWNLa214Rmc5NHJzNFBvSjRhOFJ5d00wOFdfMmc5SjZsQzVVc1BTakNpamVDNEVoVF9DeWhlLVpxSHp3UzRHa0dLQ1JQYXJUT3Ntc05aaVp4TzFRUGF1MnRRalluNFNmTlFXZ2RFSVNHQzJHaE55OUN5eXhEMURJajdKcjdsYUNvMHoxVEs0MkcwakdfaXQ5ZUctSVJweEdmcE5ZRW02TVRUYWMtVUVn?oc=5
 
-- You Can Finally Turn Off All Generative AI in Photoshop and Lightroom - DIY Photography
-  Summary: DIY Photography
-  Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUxJMjZmaWhHVkdTZEEybmVvUDVEZEdqZTJVbXVzYXNzSTVlSEpzQmlnZkdGa1FQaXd3Z1YzcXpIT3BYYUVNa0x1eDVyZ2FrZW9SX3RRcVl5bWhnQnFtczJWNXFTeENLNmJhekdoR0hyNHdMa0VXZm9JLWZQUVlySXktLU1vNmRoelhQbl9IUXR6SEwtUmc?oc=5
+- JPMorgan's bankers for the ultra rich are getting a small army of AI agents - CNBC
+  Summary: CNBC
+  Link: https://news.google.com/rss/articles/CBMifkFVX3lxTFB3amxTSTVOV3pKM2I0a1pwMFhVSmgyZjNFOTA2dmh2aFNZaXlLTHM3NnU2VXlQVTA4czFqMVp5em1IQ0VRdHo0TS1OYkRMNmE2cDVBZVFJQ3NTM3pjVTBiRUJJVkp2alV4VW1Ec0xlaHZUQTdmOXhzbWt0S2pDUdIBgwFBVV95cUxPOXlCU0NlR0dtei1UQ2R4cUxpcF9qUS1hb2FUTDlhN005THZKdnJzaDNuMndzTXktRWxaN2tVckRQTWQ4LUJLdFNUQ1NreFpKSlo2MU15cmdxSWhyU1VGRngtcnY4dDFYcEpTS0tHcE1lY3VsR19UR011QWVRYXVOSWo5NA?oc=5
 
 
 Markets
-- Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks - MarketWatch
+- Markets News, Dec. 16, 2026: S&P 500, Nasdaq Jump After Two Days of Big Losses as AI Stocks Soar; Nvidia and AMD Lead Chip Sector Rally - Investopedia
+  Summary: Investopedia
+  Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxOeE90MDJvS2R1NkdJaHlXX25zbzhSeU1jYmVNNjJONk5ESm9jSTl1NXpYdmtxa0pxdFVvbnJjQVpHb0stOF9ibDlfV0J2MHJPcTgwd25zcWpvVldWTDBIUExLZlhxQVZRWnRqX0hndUhfdHNtZ21ONFMzS0h1RnNlVmhZOHNVZ1Z3YkczNEJuYldxbGxkZkxPZDVWQ3VXMFZYUXc?oc=5
+
+- Stock Market for Dec. 16, 2026: Dow snaps 5-session skid, S&P 500 logs 1.2% gain and Nasdaq finishes back in green for 2026 as tech stocks bounce — live updates - MarketWatch
   Summary: MarketWatch
-  Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkhKY2JlLXR4NjNBLW5kd2lscllGam9tXzVQTVZGc2w0eFlZLXYtTGlYQTZpOE5OMm9kWVlEYXB1VVl2X0ZOMUh1TnlpVkE2N2RSWlhnc0dNNWJ1OWR4a3RiaGJ6Q0RJaVdEc0NTMEVIb3hOcXFsMVlBbXJheUwzRnJuYTBLRE1DTjZQOU43WkpPb0pqZmpiYTZaLXRpOFc5dXc0R0xpQQ?oc=5
+  Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGtxX3p3RDV4U19FZndoME9KY2tobVktRzVzOWM1VXZkdUhLMGlzSnJ1OVpDSnJ3SGxxNGphZTBVZUJzdnpKYjVaQWRqNmFZNXdSQV83TXI2cmdyZTRRUmxZVHo0bDZ0THV4TWtDbmk4VUhBQ3lCWk5DZ2FkaWc1dFBIMFZHZlF4MWdtT1NnRVYwQUo2RUFJWVJWLW9KbjdWR3FrNkhKUGREWG02MnNtYQ?oc=5
 
-- Tech stocks tumble: Is it time to buy the dip or brace for more pain? - Fox Business
-  Summary: Fox Business
-  Link: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OVHpibEhJTTlhTGR5SUVWbng0RGxUM2RWejJVeE5YVi1EcnRSOEtCNFB5VUJGbUpLc2U4WTBzZlI0UldVeDFOQnFNR3dIaGNVc0RlYlV0U29qN1k?oc=5
-
-- S&P 500: 8 Stocks' Growth Is About To Boom For The Next Five Years - Investor's Business Daily
-  Summary: Investor's Business Daily
-  Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxNMENBOGo2ZzdpLVpKR19xWE5SM24wSmxZY01LRnNsUmZmckMtclV6OWRpbnBnVDB2T2w3OGE3bkx5N3FrMElDTnBBb2dJSFpxNXZ3cFBQdjBJUDhXUUg4N3dMMTdxSEx6a21wUUZmVm4xMHk2WmF2b2FNTFlaWFktb2YtaUp1ZmxfRHRXbFN3S1REUDZmalJnaTNldndEQ2J2OVBMMnpGS1FpU0VIQUVkemE4b0k?oc=5
+- Talking Points for Turbulent Times: Jobs Growth, Inflation, and Market Volatility - ETF Trends
+  Summary: ETF Trends
+  Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS2hnQ0wyeFBKZnhfMFFveUhldHhaWFd0ZnV5bi1yLXZHVmRaVXB0d3FMTmFlUFhBV2xHSFIzS2F6UXBicGNCRm12QnFRS2tOcnBsTVBzV01fTnpsU3Q0bHFSWkdmbzBxc0luMVNLMXFZT2FUeTJNNHJ6S19keTNQeVBvdjc1TzdsdlZDekloeFQ5NkFWeF9sMV84azQybVNyVWhSRW5kSkVYRGo5ekEyakd5UHJ1ckNfd20yVTVvU1U2dw?oc=5
 
 
 Travel / Boop Relevance
-- FITUR 2027 Puts Tourism Technology in the Spotlight With a Record Edition of Travel Technology - Hotel News Resource
-  Summary: Hotel News Resource
-  Link: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMNTBLRkxBaTlOcWNPTFU2c1YzTm13Mm1iVUhtalgwQ01kbGJMMS1Qb1lDYThYMFRuaTBDREF5M3dBbkpLQzhqQkxCWlZpZmJadk5LQjh0T0o4RnBPbHZ2LWx3?oc=5
+- Travel Industry Veterans Launch Free Travel Acceleration Program as Gift to Next Generation of Travel Startup Founders - The Detroit News
+  Summary: The Detroit News
+  Link: https://news.google.com/rss/articles/CBMihAJBVV95cUxORmFxT0hpdkUtS1JqZ25pd0tkaFNBVElhZXdMRkR2dlNFdTRXNlYySnpBU0RyeHBpSkNTTmVVam1xTVU5dzB1LWhwMG5GUk1lNFZRakFiTUhYNFdneWxzSlZDUDU5RkRnOXhKUHVYbTZVbXZaekVGcXgxNTVmQWNnMGZsME9NX0xCUkJNcGFRNFhrYzMzYzBRTV9iZ3RvdlAyUzNWZUhRRlViRm4tTFAyQlowcDhSbGhpNDMwZUdoUktKNFN4ZXR2UWdySkJ5UXNLczI1azQ5T1NFVmJyZW9KVUtleUN4cC1IMkdCUlFjbU1rNkJHYWdKUTJzbmNIbW5qMVF1LQ?oc=5
 
-- Booking Train Tickets during Peak Travel Season? Here’s What You Need to Know - TechBullion
-  Summary: TechBullion
-  Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0xuU3o4VV9URnFZUHh2UFFza0tZSTB6bUR6Z0JhalV4R1ltZ3E1VE5iVWExQXQ1RFA4SG56b2ZrUC15MGF6ckZNTndRVmQ4YkRSTlhzaFgxczc2U25PWWlqQUtGckNDV1NpWFlpNTBtR2pHS0kxb2NDam1TUmJncHlmZDZuamdCUlZ4NWU5Y2hpV1R5T0s5THJfYjRYa3ZMUlE?oc=5
+- Korea honors 37 tourism startups reshaping travel with AI, digital tech - The Korea Times
+  Summary: The Korea Times
+  Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxQNEZ3RVJsMGk0bVBpdkt1QnZJWk02b0M3cGxXdG14cG01aDlWcXgzQlBDVF9lVUtQVDBGZ2F6U1R3MWUwazRMQl9IcldDeWRzMm9RY0tGUXRIMUdINlJmSnQ4SUFNYjVyYW9xSUhDb3RqR0laZ29DM0p4SG1seVB5SXNKdVczTEtLdnZJZTluQnRZLVM3LWNwdG5jTGhWbG04MlhaazJ0MFVCVnFSay1JVUJqbEkwdzV3YmJTRF9kLWpaYVdTQkU0YnZn0gHPAUFVX3lxTFBEaDZPOWotcDFnTmUtSHh6b0pFcjZMUXZJdElRMUhLXzlCQWJ0X2pNUUg2ZjlMWUpkVWFxOGZ2T0dCUHZqa3VnaUZVRDNuVV9zbTduNEpPUUNLZ092NGwwd0M3U1RSaDhaZi1nRS0ydWZBd1ZSUkU0SllMSXd6RE9ZQ3JUYXU3UUJ6cWsyOXBobEwybGt0eE01a0t6Q1ZMWlR2Y0NJa3J3RDlzSDNpbVJ2N0lyVUJ0WDhuZlhLMXlVYXBjSTQ2ZVJ1a3FYZnJNQQ?oc=5
 
-- Will There Be an AI Travel Backlash in 2027? - Travel Pulse
-  Summary: Travel Pulse
-  Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxOWjFWalp1LUhzLU01dHl1UlBUanU1VEZrcWE3a2RNVTVGdDg2czR3eFNuV3YtcnBON0dnYnJiZ2txYm4xLUthYmNNaXNJWjNOY0JKS0JtN0lpVEJRZk5pMnY0TEtTVXdsdXJxR05BSHJiZnFRbWpDdlNVYXllMG1nMGJsemg2NlczNFlMU3A2ZGk?oc=5
+- Dallas Built the Last Era of Travel Tech. Can It Build the Next? - Skift
+  Summary: Skift
+  Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0N4azRjREkyY2hCYkN5eURoQlZYY2JadHVsZnVISHJCNnRLSFdfRnppaXRrOUQ4T0RpNG1rYTJTUHFIMnNVa0duWDFlcDdYSFdxcmg0U2s2SkFmdW9zUUNyVlEyU0k4N0JDSXhNVEY4OW9JZFZUWlV2WWFKUk1lTFNsTGdiak9kZ1BCQ0gyUm4zVlRjZF84?oc=5
 
 
 Bottom Line
