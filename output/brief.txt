@@ -1,78 +1,78 @@
-Morning Brief — December 21, 2026
+Morning Brief — December 22, 2026
 
 Chestnut Hill Weather
-- 32° to 47° today. Right now it's 44° and feels like 31°.
-- Around 8 AM: 36° | 2 PM: 45° | 8 PM: 35°.
-- Wear: light jacket, umbrella, wind-resistant outer layer.
+- 29° to 43° today. Right now it's 42° and feels like 34°.
+- Around 8 AM: 30° | 2 PM: 43° | 8 PM: 32°.
+- Wear: coat.
 
 Breaking News
-- [Markets] Gold rises as markets await US inflation data for Fed rate clues - TradingView
-  Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxNZVI2MjdkVkFieTZCUmpFbTEyamFhS1hGX3ZaVmZod3pjOUJwNGF6YjhzNGhxM1pzb0lGZXA5elc4dE82SE9ucjN4OF9IZjQ0UHFnTUVXYWFISFhCRlR2ek8xOFdWMzFPRUFuZjhwTkNSbGhBb0dFRE5SbDN3aUYtU3VrTDVON2lzTGE0RTJfYWM3R1p5elFSXzQwRjgyMjNWSVZvNFJGRVNNd2t1ZGExNWF2MURfQW13WWlUcTN2WDEwelNWQU15aXMzOFN2ZXc?oc=5
+- [Markets] Stock market today: Dow, S&P 500, and Nasdaq slip as chip stock rally pauses - Yahoo Finance
+  Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxPb25WeWRqVV9yWjlCWERUVy1YRUlrWk5VOTZSWnpSRnE1eHRfM195Ti0tNl9OTHJLcE5Vd3hCd1B5cFE1NTRRVFowR3NQVTN1d0dFU1FjWDF6bkxkWDVRVUs4bmpCRXM2YnJXTGtkOXdpU2d0aGdTVmFQaWNwSkg4SUV6c3dDbHRMQ29TcXI5WjZpWDA0WGtaN0FmRXlNdlNSQ1ZZeC1uTDRMRlhzd1l1R0FuUlE1eVRhMmpUb0g4QQ?oc=5
 
-- [AI] NCUA Makes Federal Funding Available for AI Adoption - CUTimes
-  Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxQU2RFUG5xUVVaTUpndVUzcUd1al9fSHd5SnAtN2xGUHRvVmZVakZRYWJ5VlRpMklyWXFra2ZnSU9fbnMyc1NrcVo4UWFoVUZfR3ItU2xPYXl0WEljV0FwWS11Y3NHWUZtM3dCdnlwdGNUTDVtbnlsazZVRXZNSEt2alczSl9ZVEdzRUFkYQ?oc=5
+- [Markets] U.S. consumer confidence slumps this month as anxiety over inflation, job market persist - ABC News - Breaking News, Latest News and Videos
+  Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMm9NR2dHT0k1eWZxRzB1Zk9uYmNfQWZuOHgtWGxEZ3hBNnNYcS01UUdnZ0RWWktGOFNYSmwyNGU1dzRIMWJhQzFaaFh0bW12cFBiTWxXZEs2a3VCcml2OTFyYmxjZk1vSEFveFVLTVpVRWg4R19Fc29KU084VlNEUzBlWVNmN3FKZC1Hb3JfUS1yenE4aE95LXpMMm10c1JUTzNOVThFZHFfUdIBrwFBVV95cUxPTktQVUcyb0ZiaVJXYlNOMU8tRW4yanFvc2ppcjhCMzZTNm1zVUNkWEpqdFFXTHBkbmhBWkpyWlhBRG1iM21BZXE1bDB0a2M3YnNqcVpBaGNiSGpWNV9ZV1p2cFRndTVUdkFhTGlJRFM1TFc0UU9HdGcyYk1ZTzBMZVI0aVB3X0hZcFVBMTdQMXlLNjFUNE1Za3hVRDlIZGpxRkk0cjBlTHlBV3NJRlpn?oc=5
 
-- [Markets] Wall Street higher as investors eye AI, inflation risks - Reuters
-  Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
+- [Markets] 【Asahi Yukizai FY2026 Q2 Earnings Call】U.S. Semiconductor Demand Drives 28.6% Operating Profit Rise to ¥5.6 Billion; Full-Year Dividend Raised ¥60 to ¥180 - finance.biggo.com
+  Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rdDNPN2xkMWdhTFRrVEx5Q3NvTlVBa0lRbnNsN0VuV0xiSUNrbkZSSU8wdzlReDlnZldURVdzVVlsaklJZE1obVA2ckFiT1F3dTVqWGF0Z1JkXzNPNnZGcg?oc=5
 
 
 Must Read Today
-- [AI] OpenAI Agents Wrote Poetry and Held Virtual Wedding in Experiment Gone Awry - The New York Times
-  Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo?oc=5
+- [AI] Datos Insights Warns of Industrial-Scale AI Fraud and the Rise of Consumer AI Agents in 2027 - FF News
+  Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUFZbTBLVzlDR2lZdFFsRVVOVk9JUmctS1UwQ2hNOGlVTVZKQkZOZGFvZHVFMUM1bFJTcURQTnZTc1hiMlV3OW4tQ05vMWEzTmVoNjRDS2RLS0p2WG82TU1hU25QckstNkJBLTBWckRhSFhsWVhLVmp3enJKeUtGcEpKRTA0ZzB2NjZLZVpMMlllM3gyZUtEeWVXQm45SmZMeWJlMFNBUEw4TDBQT0dUNmlQdw?oc=5
 
-- [Markets] Stock market today: Dow, S&P 500, edge higher in kick off to shortened Christmas trading week - Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSDJpYnM0LS0td05xeEYyTnlZWUtISUV4SzhPNmI3ZUVaMnBER1VmOFhaOFA5R1hUV2U2czJHX1FHN3ZpUUxrbExxRmlhNEgyX3pRbGlRMHp3cVlSUWNXU3B1TENibEtpc2ZidHZOSGw2ZmgzT05zaGtJN3pOeXJ4bmdYNHFOdGNIMVMxNXExaHNPcndKOEFselEtakduM2lTQWNoQnpzejFFY1VEZno5LWZTbGxHSWRJLUJqTVhETFJtRl82YVdwMlluWmVENHJPZ2tkZTg5eF8tMmc?oc=5
+- [Markets] Stock Market Today: Nasdaq Sinks In Face Of AI Chip Export Bill; Chevron Advances As Oil Gains (Live Coverage) - Investor's Business Daily
+  Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOMXdjUFMteUpYa2xweHFrTDRuNHBteFhUc05NbndKaTRaT1UxSTBlNEVrb1h3Tnl0OXAyMVZSd1RKVFRVRHlJUnA2TWE2VU1Sdi1KMDRSQ0xTc2pTQXZ1SUVUVWlTWm5NakJka25YLTVfNHBsdDZDVE5tZEcxQXJQM1F3MGM0VkRZTEpWbG9KOG5FSnV2b3RXMUNWRXNxRFVtWEVFbzBCdGx3c3N5OERsdjNIdkRoMkNqWHR1RTBROEFVY2kw?oc=5
 
-- [Markets] TSX rises despite gold slump as investors await U.S. inflation data By Investing.com - Investing.com
-  Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxPeTh4c3JBWWs5MzRrN1drelhoYjYtUzczeDVSRWw1Xzd2MmRoRGZmM1AxcjM2YXVwTXRvd3ZZTE5aRUZzck91ZGNEeUFDRm1fWjl0bVo4VTI0X0FsVTZWOVVZZDh6YUVpVFRram95SUZBVjhGZzJ2dWhCRjZkTW9KWHZ1OXo0RUNhN3BDRExncFJXckJaanpsWkdBUDNjU0VhMUpwclBUUUU2djhPYlRQaXNfT1dLcnM0dVdKWGJ0bWJ3UXZYdUo4?oc=5
+- [Markets] A Reporter Gave AI Agents $1,000 to Trade Stocks. The Bots Lost a Third of It. - Entrepreneur
+  Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxPM1Nac1JhQjVmQlk5VFZobHp6RUo5T2lKa3ZzVXF5WU5lR1lKdkdvSk1tOWtfa3NXVlJyc1luZHRUZXVpZko5TEtuUWRpcGt5MGxjU2V6Z2E2SXczb1hKNnBkMGlteERHd0JzVFA1RUNPU1RfSThnbXVwYnJqS2h3anVOb3d5cUFLb3Ewem5OQlZPOGk2N095eW5XdnlVSlc1VXlaR3pyczk3NGVsS2tPRWFJYw?oc=5
 
-- [AI] Amazon strikes AI shopping deal with Instinct, ending ban on outside agents - CNBC
-  Link: https://news.google.com/rss/articles/CBMibkFVX3lxTE45a05qLWViQU5jLVNZbVJudlZ0VUlXWThrd0lYVjZrZzlSZHlYVzNZazRXazZNamhRR0pmNEtQWkV1dlpLeVJHX3NJLUJpa2F1SFpXMUlwZEJUR1p2RWdSSWNrMDRSazBDdEF3NTFn0gFzQVVfeXFMTWx2OGM5Nk8xSXZpaEJ5dlBmUDJXeFhDQkN0QTNvczNLd0U0REpHdDJEZnJ5MmJZVnJEZFRnR243WlRoY1BnOWlld1FxQ3JEWlg5RVo3dGdXbUZGYWxPUF9nNlRKS0dOUE1xSFNXYldpc0xUUQ?oc=5
+- [Travel / Boop Relevance] How Is Booking Holdings’ Stock Performance Compared to Other Travel Tech Stocks? - Barchart.com
+  Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxQVzVlblFQeF9KR25BNURQYmpLQ211bHQwLUhzd3Z1R0oySE1HelAyM2ljdUhySWZ4bUY4T01YakxCelpZcXdBUlpDdGpQLWdMUWFaWW5aWnQzNGJES2IydEx2aFlwclhxYjdPZTJOLUJIVkxKWmRBRkszdEM2RFVacGx4VThDRXJjS3ZxNjVId3M2OUpxSXZhWTJlZTV6dl9tTGJ2WmRnUmFrcHBySlNfYmhHWUZ5MTV5VnNKU0Z1bw?oc=5
 
-- [AI] Amazon opens up to outside AI shopping agents — as long as they show its ads and leave out rivals - Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMi7AFBVV95cUxPallLSmdqRVlMNUhSeTczU242ZVpfZlIzUEZkRkpLR1FiTmxFV3hjeDVTNXZLUl95MjZBWGtMWlNkdFdhbEZ1TWszbGtlNHp5QVBmNEtJRnZCRm5ObVNuNjl5ZjVxS3dkcnp4dFkxUDVKdVpZUlh1Wmhya2FWMk1jeGdtZmxrVFpIUXgtN01Pd2ZtVklSWXJKbnRqOXExcTFmLVo5eFplYS1DZHBfbURtYlQxcjhxR0tqazdEVy1Eb1V6NEU0RFFVcUJaMkhBNng1eGt4UTNDYzlLSmwxc2JDN3VQc2h6LUFObWJkVg?oc=5
+- [Travel / Boop Relevance] Booking Holdings' travel startup Vayo starts booking trips with AI agents, even on rival Expedia - GeekWire
+  Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNejNTdG1EWGVTMVNFMkI3SjJIX3NXOF8tbVd4eWk5ZXF2dnd2MWJZRVBMWGdZdW9TUEk3T1lsT1pFZDB0Sks5ZTJ1SFZULVhBQlNCTTdLOVBEVjM4d2J5WHd6WnhQVTJMXzNHVTQwWFhfQUxZcjgxMGZxMXVEUEczcGZnazQ4SG9McjIyblRrQXl3eExxcWFkelktV1VKQjdjR25MNzZiQVBCVWVxbVNQVUFQRTYtbWtUUnoyRWxuVzhrMm8?oc=5
 
 
 AI
-- Shopify’s new Shell app lets AI agents build software for merchants - The Next Web
+- OpenAI agents wrote poetry and organized a ‘wedding’ - NPR
+  Summary: NPR
+  Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlZMRFN6X0Vhdi1jYXh1d2xNX3Y0U1NrYnhhN21CN0JTdDBJRWZVa2RiTHJIQjA4TzhodDRGcTRkVVhCbWJEa2VnaXh0a1ZZV0wtSHUyZlVtUzk4TU00SHd4UEFteGU1Wm11Wnl0U3FnYkU0ZGYyZ0NrN3RmaGRFd0lWZ0R1UllPZ1AxaGFuZF9wUTdVNTZweWkxU081NlllT21vNkJ3?oc=5
+
+- Routine errors can trigger AI agent 'meltdowns' - Tech Xplore
+  Summary: Tech Xplore
+  Link: https://news.google.com/rss/articles/CBMifEFVX3lxTFByUWsta0FkQUEwMHVndlc0VGJUODhTdE9vWkxiWkhoUHR1eG9SbXQ0THJPaUVSaUo1cFJUSFRmYS1qLWxPTG0ycFBhcVRwUHFfWUFMQy1Tdjg3bk04YjZSSGQ0czJUX3gyLWptRE9hQjJON2RMbHdDN2JOWTY?oc=5
+
+- Slite AI agents ‘add to human reading’ so far, its CEO says - The Next Web
   Summary: The Next Web
-  Link: https://news.google.com/rss/articles/CBMifEFVX3lxTFBoVW9QMURTaHlOMERfRkhMdFhqMjhtZERHMlRHbDVWcmNpeUg5SFdGdEpMdlNEU1VnYi1uSHJIb1cwekUwa2tHQ3BxbDdSQXZOb0I1QXVJVkEyWjdUOEw4ZGt5eXQtc1Q1UXZuZGhwZlBhSUg2ajJfMFJkY3o?oc=5
-
-- Earendil releases Pi Roam, an open-source agentic operating system - TechCrunch
-  Summary: TechCrunch
-  Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNZVUyV0FCNVpZVURGMjdvYVg5MzZucGowMXYweENZT3RzMWxjLXdRWk1EQ1A1dHR4NGZ5ZzNGYXRFWWFsS0lZYnJaWDhqQ0FKeTBmbS1jaXJGLU8tVE16VTNEVFFKTkVsV1VFYUN5OFJ1Y3VfdmI5X296WFRtT1NvLWZRSnNhZGozazdvVkRsNlcxVXFrTVVWX2ZCbHI3cTEyY3c?oc=5
-
-- Nubank Lets AI Agents Into Customer Accounts as US Banks Hold Back - PYMNTS.com
-  Summary: PYMNTS.com
-  Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxPOHgwTVRzWlRmNnJHeW5Ed1B5ZV9oLXA0UlBVWkprMnd6Ml9LYVJfcmVEek5JLVBURXJ4bFEtbzVNOHFyYXE4U0o2M19CRHBoNXRfNVY1N3hxeWtsQ3FQQVRybDR6UXJWWmRwNTYzWmhzRkRENVZ6d2x0cHJCQjFlWnhzMERQSzNyNXlIbGozaFlvdDNNbzFaaU16UF9IUFhSM1pWcGZfZlUzUnhl?oc=5
+  Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE9FdjllbEM5SGRYS3JVS1ZpX3N0NldIdEVEcEFOZkRKWnM2a3liWGFvQUZTQUVfamltOTh6aTdISkRqTUVBbjNnYWtwdDliWlNVSGdRaW1qUUpqM3ExZjFMaWtDd1kxS2xIMERMNzFfVWFYVG9paEVkN3JabVNZdw?oc=5
 
 
 Markets
-- If the Fed Raises Interest Rates Again in 2027, History Says This Is the Best Move Investors Can Make - The Motley Fool
-  Summary: The Motley Fool
-  Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLVF1NVBCVXFnZlI4cWRxVXk5Sm1nMVpiczhKUnhlOGIxUUFvVTZyclBsT29kVUFJcDhYTGJPWmJ0ME80NTJCX1dkbzhpRDM5aXhBWjB1TEhobmJSeEJMbXMzdHd4SWlHaWpIWHZsUC1CUC1WOGJKT2pIcEt1Vk42ZGxjVy1ZcFlpdVZoZkFpVVAtZXdJZlViaWo2d1A5aVNwNVdabFBaR3BQS2pkU3RpcVVyQngyNDJYS182VHBsMEhNWTlFczAwNXRRTFY3RVhoeG1lTnRCM0tPVms?oc=5
-
-- Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits - Investor's Business Daily
+- SpaceX, Anthropic Gave IPO Market Big Boost In 2026. Here's What's Coming In 2027. - Investor's Business Daily
   Summary: Investor's Business Daily
-  Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV05DLUtBeDNoRm5sbU16cGJwbnBEVmJ4UVJoZVhsY1oxTGE4RUF3WVIzOGJ5cllfam1kNU9JS2c2bVJudk5XWEx2dFZIM01aSDJnTzR6Q0FYUG1xZU02anlDV3pGTHZ0VTZWeFpQX01qSWRZU0NpSmRIWDJfTnhWM0pNSGZtQnRv?oc=5
+  Link: https://news.google.com/rss/articles/CBMickFVX3lxTE0zdXRzWGhKUjA4ZDM0dG1KYktfWmpTeWczaWFPV21DQllWQ0JMLXlnb0RkeWU1X05ydFdKRl91bWEzX0RXWkhrMjlEMlpoTGQ2LV9xQ2N3R0FwUGhKTlhSSHo2T25Ndmg3Z2pRRkZFVXlkdw?oc=5
 
-- Markets News, Dec. 10, 2026: Dow Drops 1,600 Points, S&P 500 and Nasdaq Plunge as AI Sell-Off Resumes; Inflation Data Reinforces Rate-Hike Fears - Investopedia
-  Summary: Investopedia
-  Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNVUZZSk1yaHRKMW5XT2lIdlZSTjBOSFN5eENWOVpCeml0enpfZi1xczUzaWswc0VLbEFoS25aSk4yVmZvLWlMZk42TXktT1FKY1k3TE9IRndPbzN4bHY5SVBadFgweXNGRE9YOTdDbUhydW15QlhtVUlkUmF3Szc0VGZ3YTQzaklkM1NnNUJPVGF6TkhvOVozckR3?oc=5
+- Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates - CNBC
+  Summary: CNBC
+  Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5
+
+- Market Manifest: TFI and Kodiak set the stage for capital raises, driver availability slumps further - FleetOwner
+  Summary: FleetOwner
+  Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXFTX1F3OWpwTUs0R3kydkFuaG12ei16R0tPcW9nSV8xUEZMUnhRankwV2xXNE4wMDRuZHR1MHozeUxuYm84SktPYVg5UVBDR0hPWm81N1R0Z3FQdzBEYU8zMHhUeG1USHh2dXhIYWtIYWpxSzhUbWJFOFc5VzVqQktyMEtfNWxDTTFZazIzVVhLU3FjYU12bnpTNndVT01fd3hKcVoxMVBDSjRjNnA1LQ?oc=5
 
 
 Travel / Boop Relevance
-- Holiday travel rush underway at Gerald R. Ford Airport: What travelers should know - FOX 17 West Michigan News
-  Summary: FOX 17 West Michigan News
-  Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxNMV9RZWVUMjNicXo2WE1IMERoWkJUYTR5NFFFNmx5ZjNnQ2J6X2dmNnMyVXIwSWdJWS1TRWxZdWF1R2xqcGtJQ3ZvXzl6YTFFRE1ibmFGUllHQXdDUlRWVGpaTHBRaU1QZUtVQXE2VkdOdFM2amlrTnRvQ0hrd0JodzdzR09rZ0RmeHNKdEl6NlRJcXl1TDZVSlJ6eENxWjZGU0lvV3NyZ0lRRld1MHZzY0pZaW1yeVQ5Q0g3M1lEUkY3OUdJ?oc=5
+- Travel Startups Raise $3.2 Billion in First 9 Months of 2026 - FTN news
+  Summary: FTN news
+  Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPVlJEeHgyMU9kRGJEamdqZVVTV1hlQzFrY19jUVRyc25NWU9iMVlaakZGMFg3Q25OM0tLUTVMRlV1b1BsVkZJMDNsUWpJTEh1MEl0bzlTaDJQMGxFS3dMc1pZbGpOWmlUeEhOb1lUakJfeS1qX2NXQmZnTEJPXzN4TUNCb1pZNUN4aEhhcVB0WHIyVXBpR2NwcURLQkJXdmJZY3NQQUpn?oc=5
 
-- Alternative Airlines integrates Dohop’s flight disruption protection service - ITIJ
-  Summary: ITIJ
-  Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxPLU9ob21mVVpSOUYwbjhtV2dLX3BBOEhEa01LRmN3U2NZY1dZLW5hLTBNcmpuWlVXeFhNWEVxQmRqdldqVHdFTFpJTkJsS0RvcGZRRjFpbU1hOUFvM3FNYzFkcVFuV2tNMGwxczdKb0JBVGkxVENHSlRxMEU5ZEUySy1BRS1vVkFhSzdBT3o3c1FfQ1hIcUdLaGw1TFowTWtNWHpVQ2tRc1ROOWFR?oc=5
+- AI can help book your trip. But travel will always be about people, says this CEO - World Economic Forum
+  Summary: World Economic Forum
+  Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuRTBxdDhRd2NRMkZlWVdMb2RsUXMxemE1anUzNUdLQkNHbm15cWZHcHhTRC1sbUhEZXUtWjcyUUZGMTNjM3dLVU0tbHJNT19qdWNScEN3?oc=5
 
-- Online Travel Market Growth, Mobile Booking and Trends - SNS Insider
-  Summary: SNS Insider
-  Link: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TaGlOT1BUUEoxZm5UTThsOXZ4c0VjZVNMR0VCa19YQXlIZ0VnYnNYc2dTUzhjRWxuOGkxSkx6VENKa2hFdV9Pc3ByT0hEMjhXY19ydjZGUkFaeGdpZHJFeUY1dG9OUQ?oc=5
+- Tourism in the digital age: How social and economic factors shape hotel booking decisions - Nature
+  Summary: Nature
+  Link: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HcG9Qd1h0Z3VjOFBCSzFpLXc3Z0NQanpqai12OFUxbHNKV3JPZ2U1VGtfMDNFYjZTOFBQRDRNM3pQQUtnVTE2Tm5ZQzNBcUoyZWlGaTVXMEVnNmZlU0k4?oc=5
 
 
 Bottom Line
