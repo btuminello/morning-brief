@@ -1,81 +1,78 @@
-Morning Brief — December 25, 2026
-
-Seattle Sports Today
-- Seattle Seahawks vs Los Angeles Rams — 12/25 - 8:15 PM EST
+Morning Brief — December 26, 2026
 
 Chestnut Hill Weather
-- 32° to 61° today. Right now it's 41° and feels like 33°.
-- Around 8 AM: 49° | 2 PM: 38° | 8 PM: 32°.
-- Wear: light layer, umbrella.
+- 32° to 41° today. Right now it's 38° and feels like 29°.
+- Around 8 AM: 32° | 2 PM: 41° | 8 PM: 35°.
+- Wear: coat.
 
 Breaking News
+- [Markets] Stock Market Today: Dow closes above 50,000; S&P 500 and Nasdaq extend gains ahead of Christmas as tech bounces and investors digest inflation data: live updates - MarketWatch
+  Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxNU3lDREhnQjZwN3BqNnVhZmZ5SDV3UEFNalQtV0lUSTlCMW5hSVZzSjUtdURIcUdsaFlrdW1uMHFTSWFWUU1Va0NUSVExZ0JSbzdLYzcxTEpmcUFtZmhqeFFuSkpLREpqcy00SmxIaXdGWUllemFrRi1xTGNxdVVVYnVKeXBEekxkNmpuUlE3OVdrVjJacktFVmhvZENRemI1RlVoQ2tpX0toYnpEUl9QRGZ3dHJqeE9kZnd3YlZncw?oc=5
+
 - [AI] Meta Platforms (META) Shares Soared Following Launch of Consumer AI Agent Muse - Yahoo Finance
   Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0RCdC0xc0RxaGpFdHNSQzMzX01lY29aZkJ0LUZxaGlxYlpLcElPT21CLWJnLVpncUMzaTZYNkUzdFJRcTNLSy13Y0NoZjJNckNEcnJoWHZqRkZaODhldlM5cDkyS3YxZm9JWi1uenZhc1hxM3BKVGMwQ2tka19WR0Y2ZXpfTjRIOFcwUlpFNG9XU21Lb3RrLWtB?oc=5
 
-- [AI] OpenAI CEO pitches federal agency for AI regulation - Fox News
-  Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTE14bGl6RjFWbU9uWFdOYTZfWXhSWG5ZMTZNUE9NcENYRVZtVzlGQ2tJazViQzgxVWVZZThWZEFObTFRU3U4QWNfQ0hEZXlucXRxWHZPOFB3?oc=5
-
-- [Markets] Markets News, Dec. 23, 2026: Stocks Finish Day With Gains as November Inflation Data Arrives Warm - Investopedia
-  Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTM2Mk5RbExNc1Z2bjY4c1lPT1VQTDhEbWRBSF9HTG9xbGlfaXJKTW9WbmR1Y1VMdGR3ZG4xWnNRVzBOTS1IT2gyd3M3dTZYYm1TNWxOdkoxN251YmdmeENtVFEzZE5XLTU0Z2FmNHVDNGpJVUZxY2w0ZnBjVEhETUdGbExEdndXWUl1cFNaSTdYUlBhMEFNN2JB?oc=5
+- [Markets] Stock Market Rises Amid Inflation Data, China Trade News; Anthropic, SpaceX In Focus: Weekly Review - Investor's Business Daily
+  Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxOVVNndHQ4cmd4SXJsSjZvUkpGa3ExWVFxNkh5SDBHaGVaaEJZbDFONko1ZWstM0lXaFBrNndmb3pueXlhZktnUXpOT0c5aGVJZ3JXLVFYV3Jnc3RKbDhjOVBNTmNCMjVVdjNGMVZnTHJFNFRMMlp4RkE5SEl5WmN1eGkzMGo1d3RXQWlQMy04ZzhRMDZfcEZRSFRoY2gyWHAxNk14ZnlYTQ?oc=5
 
 
 Must Read Today
-- [Markets] 3 AI Infrastructure Stocks For Data Center Demand Outside China - Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMimwFBVV95cUxOc2p4LVhBRjkwSU9qaTJBTFphYm5rdFVTandhX2tlYkw5c2RCMEpNbDNITUdPZ2FvSlhSQ0VPNjN3LWFYbHE1Rmh1NDJCelhjZ3JBeWQ4RVBSdE14TmxMRzJPeE9MbGw0SHhPblQ0OG52aFdlcmdSa2MtOFlVNzlyci12Q2NUQTV4RlNBblByRDdXSWZmNGdGVmZTTQ?oc=5
+- [AI] Your AI Agent Isn’t Working for You - The Atlantic
+  Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxQclJiR2FCZzFGVzBMZ0lJTW5BV0xJeEdBS2tZcmRqZTA4VTNZeXRTTFN1TjhEZ2lqaHQ4eU9RRTlNa0lzSGh2V0huRFNaSjVfNERod2lfWl9TdUIydG41X2ZtV3VJZ0JRVlFGamU3X0hEV0c5b0VoZTJMRUxQeXlFTWlobkRvLWpEeTd6SXpya0RxVnY1ZnFDaA?oc=5
 
-- [Markets] Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end - CNBC
-  Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5
+- [AI] Dots, Duet, Muse and Grok Bot: What the heck are AI agents, and do you need one? - Android Police
+  Link: https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tRU95TE02ZnhWaGhrUG83enNieTBHM3pNcTlYbGVueTFscHFBaFlPN1pkRTFWcEFwM3lFLTc1Mm1TVlVEam1melRKb2ZEdHhKV2xLNXpTeTJIeWItSS1HSnBFV3g?oc=5
 
-- [AI] Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it - The New Stack
-  Link: https://news.google.com/rss/articles/CBMia0FVX3lxTE42dDBIRlNOXzgxeVYySlBSUmFUdVQzZkpMdE9ETVNJcFhBVWpCN05ibzAwVFdyY1Y4akFvbFZCREd5SXV2VjRwbFNPWm5rMTNhZU11WXBvVEhNR2VSekFDY3hNbWFqYldUTWVR?oc=5
+- [AI] Andy Jassy says Amazon is 'pretty far along' with some AI agents - The Next Web
+  Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE9MdHV3TmI1anliYnl0ODlleGpody1oWGRZNmFKUDFmM29UalZEMC1yNkZFVmxTYV9SeUc2UGMxV1VfaWIwUWQxWUZtbk5NZFpLWm9nZ0pJUGxsS0M4QUZYaWxwMDJXNTdOdjdOR051V05mNndLa3g3SmdSY2pRYUU?oc=5
 
-- [Markets] Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters
-  Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5
+- [AI] Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI) - The Motley Fool
+  Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXpZZEZDNlA0ZDJnMF9neFU5c1FZOVJOMWhyZ3lvUUUwWU5VaHJRWHNKOTFlejBKVm91MW1nSXkyMVoyVkRkanNWLUZQSnJpNzVxLUl0NTlGZ1ZZRkFQb3kyRnBwZ0dxMDlIMjM5LVBoQjBKTHhwWU8zcnRpVWVzUExYejNfdmxfbUU2Ni02RFNtWFMxQ3ViTW1QU0o3VmdQNURSTW9TYVhfX0ZETkRtYzRaS2pZWnZvQVpuQVd0U1VNRVVJ?oc=5
 
-- [Travel / Boop Relevance] TravelAI – AI Travel Platform, Portable Traveler Profiles & Trip Planning - Quasa.io
-  Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzg1N1kzdDBKclVsOERLQWtCazZUT2xvUC15YVJUc25fNzlpOUFhYzRsUmQ4ZGQwV2pSZnZ0c0JHaVBnb1BXTmtTMVBtZXAxUGpmUGFzZHV6WFZ1NzlEdDY2aUNlMWNCam1fdTgwNVNzclBmUl9hbVdYMmlVUmZILWpfcHAtdTNvN19tNDhnY1JlN1JXclE?oc=5
+- [Markets] SpaceX, Visa Lead Five Stocks Near Buy Points - Investor's Business Daily
+  Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnU0RVBEYUczT3diMVFGcW1nRjgtdFV4cWk1bnhYU2hoTnJSek1RdmFfclBrN1NEWWtibFRnaEs0cm0zRjl3enFCU1N4ajZ2ZUtaeXRNMFVlQmdvT1BGX2V4dFJPak5vOXRpUDFESEg1TW1LaUR1UHhwaFY3ZGRvZFpR?oc=5
 
 
 AI
-- ARTEX agents posed as a US colonel and targeted 51 government bodies - The Next Web
-  Summary: The Next Web
-  Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxPRFFtTWY5cC1xR3ZVQ0Y5cFlRQjc1ZllsRnBOU1RwM0RHYnRsdDJUSzNONDBkbzg3ZXd4UERNZ1VreVdIRGhwUzhyVXF6ZXNZYlhsa2pTbUFWYm9la2RWZDUzR2hxcXlqMkk2LTBHQk5TOUJ3TXp5OGJZUGI1MWxBbTNpLWxUZw?oc=5
+- Microsoft caught hackers ‘arguing’ with their AI agents, chats pulled from hundreds of servers that hacke - The Times of India
+  Summary: The Times of India
+  Link: https://news.google.com/rss/articles/CBMiowJBVV95cUxQRzA0S3ZIbWVzRVZESmJaN1NQYlFoV3JnZ1BQNlJJSEZkLW92MktIZklRRkVJWHpBZUtjU21iSWtWSFlCdTVTQzdvSE1ZbGtPd1pDT2R3MXN6SGphSVVwX0RhUndoZzdCVWd2WmRfcFgxUENaSlA1dzBzd3lTYkpydHR1NS1YbzdhSlV0UEJHYlFXX3kwRVNGRVpDTVVvazZ2TGxZTll1dVQwOWpIZnhlNjJsczJRVmhrZW8wbEhzQkJrc1FIejJXY0ZUajFhSnF2cDlwbzdtZGFYNUJsN3lkYnRyTE80N1g0dVJJZmVCYWQyVkV4ZnZJa2hhYzhTU054QjByem1ISnRBRVBxZzktdHlQWndXamFuVDMxeUd3UWUzZWPSAagCQVVfeXFMTWV4REh1UExLWDFfaHBERDBuU1ZUT1ZEeFNacWNmcnY1VlRzaTNmbzM1d2RaS0FDdDJxdVEtZFdURFFtamtjVVNkeUJfYWV4dDdjbUVXYXBPSjdLWUhHR1N2dHQ4dVlWS1lwQkhjVGt1WmNFWjlxWjlGQnlWY2ZlTlpJMTRpMFdnQS1zdjM0YThhTjVGMm5tNmZxamY3blpuZzl4bXBLWVcyMnNuRWpOMVhWZ1dBVmFNM0c4LUlZSFRJdk9oTVVjVEZua2Fob0szWDNmU2x0RS0wLUtlUURzc2Z5VXc3cDlUeVlwaHFLSE9qZjRWallLVGRpRzM0U1JVOFpPR09CZEJwZVR3VGxyakIxSE5DZkpHRzllWllHaWJGWVd1eGZSd2Y?oc=5
 
-- OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding - The New York Times
-  Summary: The New York Times
-  Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5
+- Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched - The Hill
+  Summary: The Hill
+  Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmRNRnFDeGw0UEg2SzhwTnEzU3l3TnRXTkJWcGpXdEV1QzlZZ2llc0lPSGR4Vk5xeFRRZHhlYnBPOTByQm5PN21FY19WLWhEel90Z3RZQ1B3aGdCUjEyZE9GMmxYd3BiM1dKNVVXZTAtb0NpazQzWENjSmdJVVpIV3dWZmVRZ9IBiwFBVV95cUxOWU5Jd1pKLWE0ZG5ySlF2cXN0bm9oUThtU3FDNkhETGUyUndpWlBoRjNrM25HeHZ6eGJnaE5iTTd3TlZCTzk1Z2Zqc0YwbWhidjhwUW90OGF5UlotWnNua1g4UWxsTWZ4TnY4ZFI0VW00Z1ByYVM3Unhlam9oWWpLSVVwV0VqMktucjBz?oc=5
 
-- The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work - WSJ
-  Summary: WSJ
-  Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjIyWHFVNXpqeFJQblo5eFd6QXp4UzB1ME1hRkZFZlBSWkVvRzZOd3EyRkZKbGFoUTBRbHIzSlE4Mm9XVlJmQTJsMlFTd0JjdUllVHRVSTdHMk81V0UzajdrbUw3SG1UU2dWbmpWUlNKc3k1bWpkbEJ0NldIRGZOdEk4d29FekRKU1VsRk1NX1p2SDdWc0JrU1ZvTVVuOC1rNnZET0JSVUZnRGM?oc=5
+- President Trump Signs Law With Over $1 Billion Of AI Funding, And US Rescinds Chip Export Restrictions To China — AI: The Washington Report - Legal 500
+  Summary: Legal 500
+  Link: https://news.google.com/rss/articles/CBMisgJBVV95cUxQaF9scGhQREE3MWlSc3p0czFybVdWUTFwV2NsQlVWc3N1eElFdVlUUEJFakJOSkxXWHpybTFxNkFBT1JXZFhabWVDOU43dVZXQVhtQ0dfVmRxb1FTcHhtV2xjV3NYMTVqZDZ5ZGlRUGpLR0FQU3ZnTnpUYjBTOUp5a0dOX2Vma2NmOHdxZG9XbTVtRDlNWURiY2p0VU9MZVE3QUkyUHNsZjVzalBianBBYWtEWUxQSGhRSXFSNlVZcnpxSGhPV1dBelVsaUVNMGFGSGJvRXlEaldtQjc5allMeEtGN3M3dEoza2d3T0VvUGM0M1NsZ1lGNkZnMl91WkxzMWpRdWcxdHFPVVRqbGZERWJ4dFd4NFRWdUc2TkxJLTZYTVN1aVl4SGJxZ002VkszMHc?oc=5
 
 
 Markets
-- If a Bear Market Is Coming, History Says Investors Who Avoid This 1 Mistake Will Win Out - Yahoo Finance
-  Summary: Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxONFZfdUJkVkpNVHEySTFsVDVwZlc0d29vNWhCX1Jia2lvNWxsRnpXVU1WUms4dDhSbDNlUm9QV3J6Z1JmWFZUTFI0NlZEaXliWmhLb1lqX3dpRnZkXzlQSzJ4RU1rb0J6T2xUckR1Q3VqV0FFdmlEVno3NWlXRDdySWdRaEo5LXV4MTlNZjBPZzk2UjRHRWkzVl9ORTE?oc=5
+- Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - The Boston Globe
+  Summary: The Boston Globe
+  Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxQZDZ2NDlOV2FtWk1TZUtqU0lRMjE5NkI5a1hKQjV0dzI4OVgzbGlhM2JmLVYyLVRENVlabHhtVF9hbUJxN3lGeHVrYmxoRUpzSXloaTJwaFNMdU9GWE15UF9kWXRqRUYyY20tdE5lMllvTmVzZk5FS01fYnpkYTllSU5Sa09Ta3k5N0loWjBfZXBiZVd0SlowbGtldnk1RjlBTk5DOWtB?oc=5
 
-- Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - The Motley Fool
-  Summary: The Motley Fool
-  Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVBFYlhUenhQeDRSQ0ViWUZpM204QWVmZFNhbUFFWFBXSW13bXFkOGZDSEp2ZXRIR3BrSTNaQXV5dUhyUjR6cFVCZGJNMVdVeVN4YXdFQ0ptbV9JQjhsdTVLSzk5SkJyVEt2bFpBU2JEVExaNkVmazNhWU1pd0JtUFdtenVCODZ1cU0wOEotMGdrQ3pBa2lVc3NQQWV6ZHJ1UURLTXFsZm9fVDVzQUVJb0NPWjlYYmpVRGtPb3RCRlN3aU1Mc2FnaTIzMkNHbnhqVklvWDBQekZRTy0tdmc?oc=5
-
-- Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges - Yahoo Finance
+- Donald Trump Just Told the Fed, "There Is No Inflation," but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance
   Summary: Yahoo Finance
-  Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHlVREFpald3MWNUaElIWmpyYW9meTJBbHZHcGZzeTlKWjBjanFXZHB3N1haMWxHTE9wVGtXZ0YzOEljYVBLV253MmhmVGI3cTVnekFENFFmRjFsRWZKSkl5bTQzN0FMN0FKNGRXN0J1bzlXQk1vVk0yREVBV3NmWnZ6UnFPV0NINEl3a2Z0TWcwTXV2T1UwTE1ab25IREpWLWxIVFhHM0UyS2QzT2ZvNGZR?oc=5
+  Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5
+
+- Markets News, Dec. 23, 2026: Stocks Finish Day With Gains as November Inflation Data Arrives Warm - Investopedia
+  Summary: Investopedia
+  Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxPdTM2Mk5RbExNc1Z2bjY4c1lPT1VQTDhEbWRBSF9HTG9xbGlfaXJKTW9WbmR1Y1VMdGR3ZG4xWnNRVzBOTS1IT2gyd3M3dTZYYm1TNWxOdkoxN251YmdmeENtVFEzZE5XLTU0Z2FmNHVDNGpJVUZxY2w0ZnBjVEhETUdGbExEdndXWUl1cFNaSTdYUlBhMEFNN2JB?oc=5
 
 
 Travel / Boop Relevance
+- Dubai-based AI Concierge targets US$117 billion Middle East travel market - TahawulTech.com
+  Summary: TahawulTech.com
+  Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxOTS1WemY2MWUyVUdkTndzZzhOeTEtRF9XZW0xSGstN3YtTjd2bmZwaWZwRExmbXVqbmNYTjRDdWJwbGVvakpxeXNGdDhURmJZeTdzbV9YV1YzSFlrTjhia0lrZ0dpLXlvQTZWcHV1QVNuWFNscmRsTHJkNVVyZHBacjgxR1h3T2hOaXdzaXVPcVlGSExwSFVmSjdpUzBiUXFubloydDFYanl5ZGpuRW9RVGhn?oc=5
+
+- How Is Booking Holdings’ Stock Performance Compared to Other Travel Tech Stocks? - Webull
+  Summary: Webull
+  Link: https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VZ1JQSGhORm5ZUmxONzNaaUtiNHR1dGxKRVk5QnFvV2kyZmp2RnRzOVh6OGg3bjVDc1dQOE82VUVjNS02b01ONWZYM181dElmQy05cUdhT2c?oc=5
+
 - Sarah Gilmore has been named Director, Government Affairs & Policy Intelligence at Travel Technology Association (Travel Tech) - Hospitality Net
   Summary: Hospitality Net
   Link: https://news.google.com/rss/articles/CBMic0FVX3lxTE1Yd3U5dXl1MEZXTjZWWVFhOUpiRXVXNUY3ZmVUS0d6MnZCS1cxXzBqUTVQY0ZNV1dWQVRQSWtaNzFhT05tN3J0U2VIM0JSWm4xMExqNjEzU0VYVENlNDI0akdVckFuMUdrOG1YZEFPMm9WaFk?oc=5
-
-- Tourism in the digital age: How social and economic factors shape hotel booking decisions - Nature
-  Summary: Nature
-  Link: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HcG9Qd1h0Z3VjOFBCSzFpLXc3Z0NQanpqai12OFUxbHNKV3JPZ2U1VGtfMDNFYjZTOFBQRDRNM3pQQUtnVTE2Tm5ZQzNBcUoyZWlGaTVXMEVnNmZlU0k4?oc=5
-
-- AI agents challenge online travel platforms with stronger trip planning, execution: Jefferies - Livemint
-  Summary: Livemint
-  Link: https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeTdwSldKWnZUME5rYXBUQlpqdVVoc0xzeHNRSUhLaTRNaS01aEVjbU9DV20yLWQzWFROUXlTTFhXUDQza3lFMjM2SnB2bEdNTzdiS1h0Zm5UbjRBYV9nQUo4NTJvUFItbWM2aVk2SHBaNk40ZjMzdWdkSWlmSGt2VXgyNVBpVDZDaWkyTzBfT3diVDc1c2N6QzVOSENoRDVPY0VVTXlGVzNSbmJmSVh5UGdDM2hCMVVxOU1LTUhrY2RoWFB5UWtENjFYbC1tcm01eFFtZUczUlJ2ejh1a1ZSNdIB5gFBVV95cUxPZ3NWT2VzcmthenZlS0lGdnRQSG1yVzlYTmpGbVdaaFF4V2VaenAxQzBac245WUR4bXRtOFhBTms2dnVWRFJBNWtQcEdTT1Q3MHRSMDNLMjBNM2xYT3JwS0Vic0dmM1NzelJZYS1zd2VhX2V0VjNaa0ZUYWxjdU1hUDZ1QUVLM0hHcEtjT3JHN0M2RVhyY2c0Qy11QVhfX0VOWHlmcUpXQjNMZXp2ZGs3blp3QmpjNzFIMk1uLVU3bVQtcjloR2FOaFk3Z19vWkdtQTRpQzBMRmpvZGhaSk9xVjlETno3Zw?oc=5
 
 
 Bottom Line
